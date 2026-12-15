@@ -1,18 +1,69 @@
 {
-  "version": "v0.5.0",
-  "firmwareBaseline": "v0.4.69-dev",
+  "version": "v0.5.0 Beta",
   "firmwareRuntimeVersion": "v0.4.69-dev",
+  "appOffset": "0x800000",
+  "imagesUnchanged": true,
   "firmwareSha256": "7d914b6c621b815587f2e51c4199df40e34610b8765fbad97fd40e215f96a2dd",
   "assets": [
     {
-      "file": "source/third-party/IRremoteESP8266-2.8.6-exact-v0.4.69-source.zip",
-      "sha256": "d0725e95e406ec6efccf0cf905e939b0028a83354bb241be902064530dacb907",
-      "bytes": 6447500,
-      "publicUrl": null
+      "name": "Arduino-ESP32-2.0.6-used-sources.zip",
+      "bytes": 21496338,
+      "sha256": "a20a0de4ba54303f6cf7ef136608cf2420ec9c5daa4cbcf9078d2c06945943ff",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.0-beta/Arduino-ESP32-2.0.6-used-sources.zip"
+    },
+    {
+      "name": "bootloader.bin",
+      "bytes": 13696,
+      "sha256": "2da382bb2de6069e2c5f48a8bc8e9d5fc2d2d35bdd1d674de42d74c6a66f2c02",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.0-beta/bootloader.bin"
+    },
+    {
+      "name": "otadata-app1.bin",
+      "bytes": 8192,
+      "sha256": "a2a9857f292460257b0ad03b30291e797b7de9dec3c029f56343df2e44fe9a6e",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.0-beta/otadata-app1.bin"
+    },
+    {
+      "name": "partitions.bin",
+      "bytes": 3072,
+      "sha256": "183185576d32d19053c27c52ecad326f7a9358e43a6cf4c0f3d7447f81d7db2a",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.0-beta/partitions.bin"
+    },
+    {
+      "name": "pussykit-v0.4.69-dev-app.bin",
+      "bytes": 4628640,
+      "sha256": "7d914b6c621b815587f2e51c4199df40e34610b8765fbad97fd40e215f96a2dd",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.0-beta/pussykit-v0.4.69-dev-app.bin"
+    },
+    {
+      "name": "PussyKit-v0.4.69-dev-source.zip",
+      "bytes": 142488870,
+      "sha256": "590b49f761a0433b1084f75e1458c0e0597a6348bbce1aacb005095428ecee60",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.0-beta/PussyKit-v0.4.69-dev-source.zip"
+    },
+    {
+      "name": "PussyKit-v0.4.69-relink-materials.zip",
+      "bytes": 173057121,
+      "sha256": "88f1413d340102a6eef3f0a3b1316a48ae74e0503d4d9eb5eaa88a588e08b304",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.0-beta/PussyKit-v0.4.69-relink-materials.zip"
+    },
+    {
+      "name": "PussyPulse-Windows-1.0.1-dev.zip",
+      "bytes": 90799,
+      "sha256": "9249ef7ebd8419d4e458a73dee00cdd86310c89f6aad23801a6c6a0fc9d8eb43",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.0-beta/PussyPulse-Windows-1.0.1-dev.zip"
     }
   ],
   "sourceIncluded": true,
-  "publicationHold": true,
+  "correspondingSource": "source/firmware/",
+  "usedFrameworkSource": "source/Arduino-ESP32-2.0.6-used-sources.zip",
+  "windowsSource": "windows/PussyPulse-1.0.1-dev/source.zip",
+  "sourceAndRelinkMaterialsMustAccompanyBinary": true,
+  "publicationHold": false,
   "fullDeviceRestoreEnabled": false,
-  "sourceScope": "Exact complete LGPL dependency only; full application source withheld"
+  "publicationDecisionOwner": "Product Owner",
+  "publicationApprovedByPO": true,
+  "browserFlashEnabled": false,
+  "browserFlashBlocker": "LOCAL_TEST_ORIGIN / loopback-only test permits",
+  "releaseUrl": "https://github.com/PussyKit-ESP32/PussyKit/releases/tag/v0.5.0-beta"
 }

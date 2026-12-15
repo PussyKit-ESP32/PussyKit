@@ -1,5 +1,9 @@
-# Source distribution scope
+# Full firmware source and separate Windows source
 
-This candidate contains the complete archived IRremoteESP8266 2.8.6 dependency source actually recorded for v0.4.69-dev, including the modified IRrecv.cpp, original copyright notices, license and existing build files. All files were checked against the .69 dependency manifest. This library is LGPL-2.1; its original terms govern it. No associated binary is distributed, so no binary relinking claim or source offer is substituted for actual source.
+firmware/ contains every archived application source file from v0.4.69-dev, used vendored dependencies, partition/build configuration, original build scripts and exact framework backport. The source manifest records all files. Five generated-font workstation-path comments are redacted only in this distribution copy; all glyph tables and executable source remain unchanged. No firmware rebuild was performed and no new bit-for-bit rebuild result is claimed.
 
-The complete PussyKit application source is withheld: FeralCat-owned modifications have no unambiguous general redistribution grant in the existing evidence, and retained audio/font/artwork rights are unresolved. Mingo's permission clears code owned by MeowKit, not those independent rights. This is intentionally not a complete/buildable firmware source package. No source corresponding to a distributed firmware binary is claimed because no firmware binary is distributed.
+Arduino-ESP32-2.0.6-used-sources.zip supplies the used Arduino core/library source, including the actual PHY correction. The exact object/archive materials are under releases/v0.5.0/; they are associated with the verified .69 ELF. See BUILD-AND-RELINK.md. The complete matching separate PussyPulse source/build helper is windows/PussyPulse-1.0.1-dev/source.zip.
+
+Original copyright/license headers are preserved. Read licenses/DISTRIBUTION-SCOPE.md and its frozen uncertainties before any public release. The PO's preparation instruction is not represented as a new third-party grant.
+
+Release-only download: https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.0-beta/Arduino-ESP32-2.0.6-used-sources.zip

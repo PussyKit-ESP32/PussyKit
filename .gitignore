@@ -1,0 +1,11 @@
+# Release payloads are attached to GitHub Releases, not ordinary Git.
+*.bin
+*.elf
+*.exe
+*.dll
+*.o
+*.a
+*.zip
+__pycache__/
+.pio/
+.build/

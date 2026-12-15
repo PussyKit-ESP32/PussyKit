@@ -1,8 +1,9 @@
-# Rights and copyleft closure for the selected export
+# Distribution conditions and frozen rights record
 
-- MeowKit-owned code: permission recorded in MeowKit-permission.txt. Notices, contributor credits, independent-community identity and third-party conditions are retained.
-- FeralCat: only existing README terms were assessed. It says redistribution is governed by linked GPL-3.0/LGPL-2.1 code and changes are shared in the same spirit. This is not treated as an unambiguous license grant covering every independent contribution. No further contact or consent is assumed.
-- IRremoteESP8266: LGPL-2.1 notices/text plus the exact complete modified dependency source are supplied. No binary is included. This closes source delivery for this selected library export; it does not certify a future firmware binary's relinking or corresponding-source obligations.
-- ESP32-audioI2S/GPL-3.0 and Windows/GPL-2.0: binaries and application sources are excluded while complete combined-work clearance and distribution source obligations are unresolved. Their license texts are preserved, not represented as a license to unrelated materials.
-- Montserrat: unmodified font plus complete SIL OFL-1.1 notice. Original approved PussyKit/Dingus.Khan branding is retained. Historical screenshots, optional SD binaries, unknown media, logs, credentials and private history are excluded.
-- Public firmware downloads, firmware source release and full-device recovery remain disabled. No blanket project-wide license is invented.
+The PO closed the license-research phase. No further legal investigation or reassessment was performed. Mingo's complete permission is retained in MeowKit-permission.txt; it applies to code owned by MeowKit. All existing copyright headers, author notices, licenses and personal credits are preserved. PussyKit is independent community firmware, not official MeowKit/FeralCat firmware.
+
+The full local review candidate now includes the archived .69 application/dependency source, the actual modified IR library, the used Arduino source and PHY patch, compiled object/archive materials, existing installation scripts and separate PussyPulse corresponding source. GPL-3.0, GPL-2.0 and LGPL-2.1 texts are included. MIT/BSD/Apache/OFL and original component conditions remain applicable; no project-wide license is imposed on third-party material. The complete package, including source/relink materials, must accompany a later binary release; do not publish the app BIN alone.
+
+FeralCat's existing README licensing language and the frozen recording/font/artwork/codec uncertainties remain recorded. Closing research is not a new rights grant. Local inclusion for PO review is not a claim that every rights question has been legally resolved. Only the PO determines publication approval; no public upload, active download or deployment is enabled.
+
+No existing application was removed or rewritten. Pre-existing exclusions remain: private device dumps/configuration/history/logs, unrelated loose music, ignored BLE wrappers, optional unapproved SD ELF packages, and unproven full-device recovery. Excluding unused export material does not remove functionality from the unchanged .69 binary.

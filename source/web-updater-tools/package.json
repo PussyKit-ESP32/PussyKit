@@ -1,0 +1,1 @@
+{"name":"pussykit-local-web-updater","version":"0.1.0-dev","private":true,"type":"module","dependencies":{"esptool-js":"0.7.0","@noble/hashes":"1.8.0"},"devDependencies":{"esbuild":"0.25.12"},"scripts":{"bundle":"node bundle.mjs"}}

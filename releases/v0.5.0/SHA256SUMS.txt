@@ -1,0 +1,9 @@
+a20a0de4ba54303f6cf7ef136608cf2420ec9c5daa4cbcf9078d2c06945943ff  Arduino-ESP32-2.0.6-used-sources.zip
+2da382bb2de6069e2c5f48a8bc8e9d5fc2d2d35bdd1d674de42d74c6a66f2c02  bootloader.bin
+a2a9857f292460257b0ad03b30291e797b7de9dec3c029f56343df2e44fe9a6e  otadata-app1.bin
+183185576d32d19053c27c52ecad326f7a9358e43a6cf4c0f3d7447f81d7db2a  partitions.bin
+7d914b6c621b815587f2e51c4199df40e34610b8765fbad97fd40e215f96a2dd  pussykit-v0.4.69-dev-app.bin
+590b49f761a0433b1084f75e1458c0e0597a6348bbce1aacb005095428ecee60  PussyKit-v0.4.69-dev-source.zip
+88f1413d340102a6eef3f0a3b1316a48ae74e0503d4d9eb5eaa88a588e08b304  PussyKit-v0.4.69-relink-materials.zip
+cc8387c5ed60ef3a19692d88b51d4e1ba5ad31625969d7b23199cc0bb93487e8  PussyKit-v0.5.0-Beta-complete.zip
+9249ef7ebd8419d4e458a73dee00cdd86310c89f6aad23801a6c6a0fc9d8eb43  PussyPulse-Windows-1.0.1-dev.zip

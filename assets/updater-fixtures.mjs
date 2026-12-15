@@ -1,0 +1,26 @@
+/* Entirely generated, synthetic fixtures. No device dumps or production BINs. */
+import {crc32,sha256,FLASH_SIZE,APP_OFFSET,Updater} from './updater-core.mjs';
+const put=(b,at,n)=>new DataView(b.buffer).setUint32(at,n>>>0,true);
+export function fixturePrefix(){const b=new Uint8Array(0x10000).fill(255);b.fill(0x42,0,64);const parts=[['nvs',1,2,0x9000,0x5000],['otadata',1,0,0xe000,0x2000],['app0',0,0x10,0x10000,0x7f0000],['app1',0,0x11,APP_OFFSET,0x7f0000],['coredump',1,3,0xff0000,0x10000]];
+ for(let i=0;i<parts.length;i++){let [name,type,sub,start,size]=parts[i],at=0x8000+i*32;b.fill(0,at,at+32);b[at]=0xaa;b[at+1]=0x50;b[at+2]=type;b[at+3]=sub;put(b,at+4,start);put(b,at+8,size);b.set(new TextEncoder().encode(name),at+12);}
+ b.fill(255,0xe000,0x10000);put(b,0xe000,2);put(b,0xe018,2);put(b,0xe01c,crc32(b.slice(0xe000,0xe004),0xffffffff));
+ const at=0x9000;put(b,at,0xfffffffe);put(b,at+4,0);b[at+8]=0xfe;put(b,at+28,crc32(b.slice(at+4,at+28),0xffffffff));
+ function entry(i,ns,type,name,data,span=1){const p=at+64+i*32;b.fill(255,p,p+32);b[p]=ns;b[p+1]=type;b[p+2]=span;b.fill(0,p+8,p+24);b.set(new TextEncoder().encode(name),p+8);b.set(data,p+24);const c=new Uint8Array(28);c.set(b.slice(p,p+4));c.set(b.slice(p+8,p+32),4);put(b,p+4,crc32(c,0xffffffff));for(let j=0;j<span;j++){const v=i+j;b[at+32+Math.floor(v/4)]&=~(1<<((v%4)*2));}}
+ const ns=new Uint8Array(8).fill(255);ns[0]=1;entry(0,0,1,'mk_cfg',ns);const schema=new Uint8Array(8).fill(255);new DataView(schema.buffer).setInt32(0,3,true);entry(1,1,0x14,'nvs_ver',schema);
+ const ssid=new TextEncoder().encode('SIMULATION\0');const d=new Uint8Array(8).fill(255);new DataView(d.buffer).setUint16(0,ssid.length,true);put(d,4,crc32(ssid,0xffffffff));entry(2,1,0x21,'wifi_ssid',d,2);b.set(ssid,at+64+3*32);return b;}
+export async function makeFixture(critical=false){const prefix=fixturePrefix(),image=new Uint8Array(256).fill(0x25);image[0]=0xe9;image[1]=1;image[12]=9;image[13]=0;const digest=await sha256(image);const manifest={schema:1,route:'update',hardware:'MeowKit-ESP32-S3-N16R8',version:'v0.0.1-dev',critical,criticalReason:critical?'Synthetic critical fixture':'Synthetic app-only fixture',baselineBound:true,dependenciesUnchanged:true,bootloaderUnchanged:true,partitionsUnchanged:true,versionOnlyConfig:true,changedFiles:['src/app/pussyink/example.cpp'],settingsSchema:3,settingsPolicy:'same-schema-no-restore',image:{offset:APP_OFFSET,bytes:image.length,sha256:digest},layout:{bootloaderBytes:64,bootloaderSha256:await sha256(prefix.slice(0,64)),partitionSha256:await sha256(prefix.slice(0x8000,0x8c00))},sources:[{version:'v0.0.0-dev',bytes:image.length,sha256:digest,md5:'0'.repeat(32),settingsSchema:3}],approvals:{hardware:false,rights:false,publication:false},simulated:true};
+ const raw=new TextEncoder().encode(JSON.stringify(manifest));return {prefix,image,manifest,raw,pin:await sha256(raw)};}
+export class SimulatedAdapter{
+ constructor(f){this.simulated=true;this.f=f;this.bytes=new Uint8Array(FLASH_SIZE).fill(255);this.bytes.set(f.prefix);this.bytes.set(f.image,APP_OFFSET);this.calls=[];this.device='020000000001';this.badDigest=false;this.badRuntime=false;this.disconnectAtWrite=false;this.backupReads=0;}
+ async identity(){this.calls.push('identity');return {chip:'ESP32-S3',chipId:9,flags:0,secureBoot:false,flashEncryption:false,flashBytes:FLASH_SIZE,mac:this.device};}
+ async read(at,size){this.calls.push(['read',at,size]);if(size===FLASH_SIZE)this.backupReads++;return this.bytes.slice(at,at+size);}
+ async sourceMatches(s){this.calls.push('source');return await sha256(this.bytes.slice(APP_OFFSET,APP_OFFSET+s.bytes))===s.sha256;}
+ async write(at,data,progress){this.calls.push('write');if(this.disconnectAtWrite)throw Error('Synthetic disconnect');progress(0,data.length);this.bytes.set(data,at);progress(data.length,data.length);}
+ async verifyWrite(at,data){this.calls.push('verifyWrite');return !this.badDigest&&await sha256(this.bytes.slice(at,at+data.length))===await sha256(data);}
+ async restart(){this.calls.push('restart');}
+ async runtime(){this.calls.push('runtime');return {version:this.badRuntime?'v9.9.9-dev':this.f.manifest.version,capsFirmware:this.f.manifest.version,device:this.device};}
+ async close(){this.calls.push('close');}
+ async backups(){const a=await this.read(0,FLASH_SIZE),b=await this.read(0,FLASH_SIZE);return [{bytes:a,sha256:await sha256(a),device:this.device},{bytes:b,sha256:await sha256(b),device:this.device}];}
+ async recovery(){const bytes=this.bytes.slice();return {bytes,sha256:await sha256(bytes),device:this.device};}
+}
+export async function runSimulation({critical=false,fault='none',onEvent=()=>{}}={}){const f=await makeFixture(critical),io=new SimulatedAdapter(f);if(fault==='digest')io.badDigest=true;if(fault==='disconnect')io.disconnectAtWrite=true;if(fault==='runtime')io.badRuntime=true;if(fault==='chip')io.identity=async()=>({chip:'ESP32',chipId:0});if(fault==='bin')f.image[100]^=1;const update=new Updater(io,{onEvent});try{await update.prepare(f.raw,f.pin,f.image);await update.execute({confirmed:true,...(critical?{backups:await io.backups()}:{recovery:await io.recovery()})});return {result:'SIMULATED PASS',events:update.events,calls:io.calls};}catch(e){return {result:'SIMULATED BLOCKED',code:e.code||'TRANSPORT_ERROR',events:update.events,calls:io.calls};}}

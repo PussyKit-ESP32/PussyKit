@@ -62,4 +62,4 @@ Base-code grant, embedded PCM, three UI-font datasets, retained artwork and code
 Dino/Retro TV are removed; the old BLE wrapper libraries are not linked. Private retained copies are not automatically publishable. Inherited PnP IDs are not independently allocated PussyKit vendor IDs. No official vendor endorsement is claimed.
 
 ## v0.5.0 beta clearance
-Mingo’s written permission is recorded in licenses/MeowKit-permission.txt. It covers MeowKit-owned code only. Independent FeralCat contributions and third-party audio/fonts/artwork retain separate rights. LGPL source is supplied for the exported library; no firmware binary is distributed. Full-device recovery is excluded.
+Mingo’s written permission is recorded in licenses/MeowKit-permission.txt. It covers MeowKit-owned code only. Independent FeralCat contributions and third-party audio/fonts/artwork retain separate rights. The final local review candidate supplies full .69 application/dependency source, used Arduino source, relink materials and the unchanged .69 binary; the PO closed further license research. All frozen rights uncertainties remain documented. Full-device recovery is excluded.

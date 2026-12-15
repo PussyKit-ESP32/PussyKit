@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "fixture": false,
+  "enabled": false,
+  "mode": "factory-first",
+  "hardware": "MeowKit-ESP32-S3-N16R8",
+  "version": "v0.4.69-dev",
+  "critical": true,
+  "criticalReason": "Critical existing .69 factory/recovery acceptance; settings loss requires separate explicit PO approval.",
+  "target": {
+    "settingsSchema": 3,
+    "restorePolicy": "explicit-only",
+    "layout": {
+      "bootloaderBytes": 13696,
+      "bootloaderSha256": "2da382bb2de6069e2c5f48a8bc8e9d5fc2d2d35bdd1d674de42d74c6a66f2c02",
+      "partitionSha256": "183185576d32d19053c27c52ecad326f7a9358e43a6cf4c0f3d7447f81d7db2a"
+    },
+    "image": {
+      "offset": 8388608,
+      "bytes": 4628640,
+      "sha256": "7d914b6c621b815587f2e51c4199df40e34610b8765fbad97fd40e215f96a2dd"
+    }
+  },
+  "erasePolicy": "explicit-full-chip",
+  "preserveSettings": false,
+  "parts": [
+    {
+      "role": "bootloader",
+      "offset": 0,
+      "bytes": 13696,
+      "sha256": "2da382bb2de6069e2c5f48a8bc8e9d5fc2d2d35bdd1d674de42d74c6a66f2c02"
+    },
+    {
+      "role": "partitions",
+      "offset": 32768,
+      "bytes": 3072,
+      "sha256": "183185576d32d19053c27c52ecad326f7a9358e43a6cf4c0f3d7447f81d7db2a"
+    },
+    {
+      "role": "otadata",
+      "offset": 57344,
+      "bytes": 8192,
+      "sha256": "a2a9857f292460257b0ad03b30291e797b7de9dec3c029f56343df2e44fe9a6e"
+    },
+    {
+      "role": "app",
+      "offset": 8388608,
+      "bytes": 4628640,
+      "sha256": "7d914b6c621b815587f2e51c4199df40e34610b8765fbad97fd40e215f96a2dd"
+    }
+  ],
+  "approvals": {
+    "images": false,
+    "hardware": false,
+    "rights": false,
+    "po": false
+  },
+  "blockedReasons": [
+    "Public profile activation requires explicit PO approval; no local hardware-test permit is exported."
+  ],
+  "publicationHold": true
+}

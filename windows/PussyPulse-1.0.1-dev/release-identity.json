@@ -1,0 +1,8 @@
+{
+  "version": "1.0.1-dev",
+  "separateProgram": true,
+  "license": "GPL-2.0",
+  "sourceArchive": "source.zip",
+  "compiledExecutableUnchanged": true,
+  "acceptance": "PARTIAL: scheduler and reconnect verified; USB delivery had missing ACKs; future firmware and login autostart OPEN"
+}

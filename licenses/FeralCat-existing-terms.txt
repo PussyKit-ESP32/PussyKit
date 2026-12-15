@@ -1,0 +1,9 @@
+Existing archived FeralCat README statement; no new grant or reassessment.
+
+## Credits & license
+
+Base firmware © `mingolucky` (MeowKit‑S3). The upstream repo ships **no LICENSE**
+and links GPL‑3.0 code (`ESP32‑audioI2S`) and LGPL‑2.1 code (`IRremoteESP8266`),
+so redistribution terms are governed by those — treat this fork accordingly.
+LVGL desktop simulator adapted from upstream PR #31 (kdelfour). This fork's
+changes are shared in the same spirit for the MeowKit community.

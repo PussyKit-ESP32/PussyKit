@@ -1,5 +1,3 @@
-# Licensing and distribution scope
+# Component licenses and permission
 
-Mingo's written permission is recorded verbatim in licenses/MeowKit-permission.txt. It permits modification and source/binary redistribution of MeowKit-owned code subject to preserved notices, contributor credits, independent community identification and third-party compliance. It does not relicense third-party work.
-
-See licenses/DISTRIBUTION-SCOPE.md for selected-export terms. IRremoteESP8266 carries LGPL-2.1 and exact complete modified source. Montserrat retains SIL OFL-1.1. No blanket project license covers all firmware/assets. Firmware binaries and complete application source remain withheld for unresolved independent rights; public release remains on hold.
+Mingo's written permission is in licenses/MeowKit-permission.txt and covers MeowKit-owned code with its stated conditions. Existing third-party and contributor rights are not reassigned. Original copyright headers/notices remain in source. GPL-3.0/GPL-2.0/LGPL-2.1 texts, permissive notices, OFL font terms and exact modified source/build/relink materials accompany this local candidate. See licenses/DISTRIBUTION-SCOPE.md and licenses/FROZEN-RIGHTS-UNCERTAINTIES.csv. No blanket license is invented for every asset or independent contribution. The PO closed research and retains the public-release decision.

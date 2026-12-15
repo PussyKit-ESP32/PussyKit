@@ -1,6 +1,6 @@
-# PussyKit v0.5.0 — public beta candidate
+# PussyKit v0.5.0 Beta
 
-Based on existing v0.4.69-dev. Runtime remains v0.4.69-dev; no new firmware has been built. Local preparation only: PUBLICATION-HOLD.
+Based on existing v0.4.69-dev. Runtime remains v0.4.69-dev; no new firmware has been built. Official beta distribution. Firmware runtime remains v0.4.69-dev.
 
 # PussyKit
 
@@ -66,18 +66,17 @@ This personal shoutout expresses appreciation and inspiration. It does not claim
 
 ## Technical attribution and licensing
 
-MeowKit-S3 base: mingolucky. Inherited FeralCat work: FeralDevs and contributors. Component authors and notices remain applicable. See [Licenses & Credits](docs/licenses-credits.md), [license status](LICENSE.md) and [third-party notices](THIRD_PARTY_NOTICES.md). Personal inspiration does not establish technical provenance, endorsement or distribution rights. All existing publication and rights blockers remain in force.
+MeowKit-S3 base: mingolucky. Inherited FeralCat work: FeralDevs and contributors. Component authors and notices remain applicable. See [Licenses & Credits](docs/licenses-credits.md), [license status](LICENSE.md) and [third-party notices](THIRD_PARTY_NOTICES.md). Personal inspiration does not establish technical provenance, endorsement or distribution rights. Existing license obligations and the frozen rights-uncertainty record remain applicable; the PO decides publication.
 
-## Local review and publication status
+## v0.5.0 Beta release
 
-This website-only candidate contains no firmware, Windows executable, SD binary,
-private development history or internal hardware evidence. PUBLICATION-HOLD applies.
-Serve this folder on loopback with `python -m http.server 8784 --bind 127.0.0.1`
-and open `http://127.0.0.1:8784/`. All website paths are relative for GitHub Pages
-under `/PussyKit/`. Firmware installation and binary downloads remain disabled.
+PussyKit v0.5.0 Beta is the distribution release. **The compiled firmware identifies as v0.4.69-dev.** No new firmware build or hardware test was performed for this release.
 
-## Beta installation boundary
-Full-device restoration is disabled and is not shipped in this beta candidate. No local test authorizations or device backups are included. Firmware/source downloads remain withheld pending the specific rights clearance in LICENSE.md.
+- [Download firmware, Windows Companion and complete source/materials](https://github.com/PussyKit-ESP32/PussyKit/releases/tag/v0.5.0-beta)
+- [Website and documentation](https://pussykit-esp32.github.io/PussyKit/)
+- [Issues](https://github.com/PussyKit-ESP32/PussyKit/issues) · [Discussions](https://github.com/PussyKit-ESP32/PussyKit/discussions)
+- [Source and component conditions](licenses/DISTRIBUTION-SCOPE.md) · [Recorded MeowKit permission](licenses/MeowKit-permission.txt)
 
-## Cleared source and permission
-Mingo’s written permission for MeowKit-owned code is retained in [permission evidence](licenses/MeowKit-permission.txt). The selected [source package](source/README.md) includes complete exact LGPL dependency source. [Distribution scope](licenses/DISTRIBUTION-SCOPE.md) distinguishes cleared material from withheld firmware/application source.
+**Browser flashing is unavailable:** the existing authorizations are restricted to time-limited, device-bound localhost tests. No guard is bypassed or relaxed for GitHub Pages. Full-device restoration remains excluded. Do not treat the browser simulation as hardware acceptance.
+
+Original application functionality is unchanged. The license-research phase is closed; the recorded rights uncertainties remain visible and are not represented as a new third-party grant. The Product Owner authorized this publication. Download the complete source, used-framework sources and relink materials together with any firmware binary. Large archives/executables are attached to Releases rather than committed to ordinary Git.

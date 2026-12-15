@@ -1,0 +1,10 @@
+{
+  "package": "framework-arduinoespressif32",
+  "packageVersion": "3.20006.221224",
+  "action": "ALREADY_APPLIED",
+  "upstreamReference": "https://github.com/espressif/arduino-esp32/blob/2.0.17/cores/esp32/esp32-hal-tinyusb.c",
+  "originalSha256": "be788c8b4be7d810e235e9d3840da3fd504d6acf0ebc18c243d80c943dd64ac0",
+  "patchedSha256": "ab9279d60dddfe9614e90501399216732eaace08abe51712e426f99893dbc1ac",
+  "manifestSha256": "2c7daa7bec8cf65391fe6106017813a954f0d6546510cee5b5ec63a87380db68",
+  "halHeaderSha256": "55c53d3f01ff463dd9a1fa3b15873099f1536e0df628fb98337c44e4463c7ea1"
+}

@@ -1,0 +1,10 @@
+{
+  "ArduinoPackageVersion": "3.20006.221224",
+  "ArduinoCoreVersion": "2.0.6",
+  "ESP_IDF": "4.4.3",
+  "usedFrameworkSourceFiles": 9332,
+  "relinkFiles": 944,
+  "relinkSha256": "88f1413d340102a6eef3f0a3b1316a48ae74e0503d4d9eb5eaa88a588e08b304",
+  "originalAppSha256": "7d914b6c621b815587f2e51c4199df40e34610b8765fbad97fd40e215f96a2dd",
+  "originalElfSha256": "555e68454384b14eb5559585a758d3894346d6579a5dc203806e12557de1516b"
+}

@@ -1,0 +1,13 @@
+#include "session_metadata.h"
+#include <cstring>
+namespace PussyRecon {
+bool readMetadata(const char*in,size_t n,SessionMetadata&out){out={};if(!in||!n||n>1023)return false;size_t pos=0;unsigned seen=0;SessionMetadata value;bool relative=false;
+ auto space=[&](){while(pos<n&&(in[pos]==' '||in[pos]=='\n'||in[pos]=='\r'||in[pos]=='\t'))++pos;};
+ auto quoted=[&](char*buffer,size_t cap){if(pos>=n||in[pos++]!='"')return false;size_t used=0;while(pos<n&&in[pos]!='"'){unsigned char c=in[pos++];if(c<32||c>126||c=='\\'||used+1>=cap)return false;buffer[used++]=char(c);}if(pos==n)return false;++pos;buffer[used]=0;return true;};
+ space();if(pos>=n||in[pos++]!='{')return false;for(unsigned field=0;field<48;++field){space();char key[32];if(!quoted(key,sizeof(key)))return false;space();if(pos>=n||in[pos++]!=':')return false;space();char text[96]{};bool isString=pos<n&&in[pos]=='"';uint64_t number=0;if(isString){if(!quoted(text,sizeof(text)))return false;}else{if(pos>=n||in[pos]<'0'||in[pos]>'9')return false;bool zero=in[pos]=='0';unsigned digits=0;while(pos<n&&in[pos]>='0'&&in[pos]<='9'){if(number>(UINT64_MAX-unsigned(in[pos]-'0'))/10)return false;number=number*10+unsigned(in[pos++]-'0');++digits;}if(zero&&digits>1)return false;}
+ int index=-1;const char*keys[]={"schema","session","records","bytes","drops","profile","time_quality","state","event_drops","receiver_drops"};for(unsigned i=0;i<10;++i)if(!strcmp(key,keys[i]))index=int(i);
+ if(index>=0){unsigned bit=1u<<index;if(seen&bit)return false;seen|=bit;if(index<5||index>=8){if(isString||number>UINT32_MAX)return false;if(index==0&&number!=1)return false;if(index==1)value.session=uint32_t(number);if(index==2)value.records=uint32_t(number);if(index==3)value.bytes=uint32_t(number);if(index==4)value.drops=uint32_t(number);if(index==8)value.eventDrops=uint32_t(number);if(index==9)value.receiverDrops=uint32_t(number);}
+ else{if(!isString)return false;if(index==5){if(!strcmp(text,"raw_management"))value.raw=true;else if(!strcmp(text,"alarm_summary"))value.alarm=true;else if(strcmp(text,"summary"))return false;}if(index==6){if(!strcmp(text,"relative_uptime"))relative=true;else if(strcmp(text,"uptime"))return false;}if(index==7){if(!strcmp(text,"complete"))value.complete=true;else if(strcmp(text,"partial"))return false;}}}
+ space();if(pos>=n)return false;if(in[pos]=='}'){++pos;space();if(pos!=n||(seen&255)!=255||!value.session||relative!=value.raw||value.records>value.bytes||(value.raw&&value.complete&&(value.bytes<24u||value.records>(value.bytes-24u)/16u)))return false;out=value;return true;}if(in[pos++]!=',')return false;}
+ return false;}
+}

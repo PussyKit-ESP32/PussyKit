@@ -10,5 +10,7 @@
   "parts": [],
   "fullDeviceRestoreEnabled": false,
   "fullDeviceRestoreReason": "Not accepted for public beta. No full-device backup upload, erase or restoration route is distributed.",
-  "publicationHold": true
+  "publicationHold": true,
+  "updateAdapter": "assets/updater-app.mjs",
+  "implementation": "Existing integrated Web Serial updater, temporary browser authentication, First Installation and Recovery code retained; physical operations remain unapproved. Full-device recovery is excluded."
 }

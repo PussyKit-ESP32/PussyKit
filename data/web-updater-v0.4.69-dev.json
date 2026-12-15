@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "route": "update",
+  "hardware": "MeowKit-ESP32-S3-N16R8",
+  "version": "v0.4.69-dev",
+  "critical": true,
+  "criticalReason": "Critical six-digit committed P-256 short authentication string; temporary strong session key, existing Windows pairing and PHY backport retained.",
+  "baselineBound": true,
+  "dependenciesUnchanged": true,
+  "bootloaderUnchanged": true,
+  "partitionsUnchanged": true,
+  "versionOnlyConfig": false,
+  "changedFiles": [
+    "src/bsp/config.h",
+    "src/system/devlink/browser_authorization.h",
+    "src/system/devlink/browser_sas.h",
+    "src/system/devlink/control_runtime.cpp",
+    "test/pussykit/browser_authorization_test.cpp"
+  ],
+  "settingsSchema": 3,
+  "settingsPolicy": "same-schema-no-restore",
+  "image": {
+    "offset": 8388608,
+    "bytes": 4628640,
+    "sha256": "7d914b6c621b815587f2e51c4199df40e34610b8765fbad97fd40e215f96a2dd"
+  },
+  "layout": {
+    "bootloaderBytes": 13696,
+    "bootloaderSha256": "2da382bb2de6069e2c5f48a8bc8e9d5fc2d2d35bdd1d674de42d74c6a66f2c02",
+    "partitionSha256": "183185576d32d19053c27c52ecad326f7a9358e43a6cf4c0f3d7447f81d7db2a"
+  },
+  "sources": [
+    {
+      "version": "v0.4.69-dev",
+      "bytes": 4628640,
+      "sha256": "7d914b6c621b815587f2e51c4199df40e34610b8765fbad97fd40e215f96a2dd",
+      "md5": "bc985e91f353ca8fabd2d3d97861edeb",
+      "settingsSchema": 3
+    }
+  ],
+  "approvals": {
+    "hardware": false,
+    "rights": false,
+    "publication": false
+  },
+  "sourceEvidenceSha256": "0f66219797c797bc71c8f435346655aa9fddfff79cbf5c24f6063766a5950ecf",
+  "publicationHold": true
+}

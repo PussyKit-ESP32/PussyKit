@@ -1,33 +1,33 @@
 {
   "schema": 1,
   "baseline": "v0.4.69-dev",
-  "publicationHold": true,
+  "publicationHold": false,
   "githubReleaseBase": "https://github.com/PussyKit-ESP32/PussyKit/releases",
   "categories": [
     {
       "id": "firmware",
       "name": "Firmware",
-      "version": "v0.5.0 candidate / runtime v0.4.69-dev",
-      "state": "Withheld: distribution clearance incomplete",
-      "publicApproved": false,
-      "url": null,
+      "version": "v0.5.0 Beta / runtime v0.4.69-dev",
+      "state": "Released beta \u00b7 actual firmware runtime v0.4.69-dev",
+      "publicApproved": true,
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.0-beta/pussykit-v0.4.69-dev-app.bin",
       "sha256": "7d914b6c621b815587f2e51c4199df40e34610b8765fbad97fd40e215f96a2dd",
-      "note": "Existing .69 image only; no v0.5.0 firmware was built or relabeled."
+      "note": "v0.5.0 is the release bundle. Download matching source/framework/relink materials with the firmware."
     },
     {
       "id": "windows",
       "name": "Windows",
       "version": "PussyPulse 1.0.1-dev",
-      "state": "Companion prepared · public distribution held",
-      "publicApproved": false,
-      "url": null,
+      "state": "Released Windows Companion with matching GPL-2.0 source",
+      "publicApproved": true,
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.0-beta/PussyPulse-Windows-1.0.1-dev.zip",
       "note": "Standalone Windows x64 application. Protocol/capability compatibility; no hard firmware-version allowlist."
     },
     {
       "id": "sd-apps",
       "name": "SD Apps",
       "version": null,
-      "state": "Optional packages · rights and compatibility review pending",
+      "state": "Optional packages \u00b7 rights and compatibility review pending",
       "publicApproved": false,
       "url": null,
       "note": "Do not bundle unclear binaries or bypass existing signature checks."
@@ -35,13 +35,54 @@
     {
       "id": "changelog",
       "name": "Changelog",
-      "version": "v0.5.0 beta candidate",
-      "state": "Read the local development notes",
-      "publicApproved": false,
-      "url": null,
+      "version": "v0.5.0 Beta",
+      "state": "Release notes",
+      "publicApproved": true,
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/tag/v0.5.0-beta",
       "doc": "changelog",
       "note": "Development notes are not a public release announcement."
     }
   ],
-  "betaVersion": "v0.5.0"
+  "betaVersion": "v0.5.0",
+  "webUpdater": {
+    "manifestPath": "data/web-updater-v0.4.69-dev.json",
+    "manifestSha256": "aff08ecc1595b8854a855d9c3181f72062d043ee495f4e303e2fc50c9f0c147a",
+    "version": "v0.4.69-dev",
+    "physicalFlashApproved": false
+  },
+  "installationProfiles": [
+    {
+      "id": "factory-first",
+      "route": "first",
+      "title": "First Installation",
+      "manifestPath": "data/install-profiles/factory-first.json",
+      "manifestSha256": "52c110bac29c61c89195a34459d2401aa09cf81cf56feaf6f12938f01e9a4dbb",
+      "enabled": false,
+      "blockedReasons": [
+        "Public profile activation requires explicit PO approval; no local hardware-test permit is exported."
+      ]
+    },
+    {
+      "id": "recovery-app",
+      "route": "recovery",
+      "title": "App-only Recovery",
+      "manifestPath": "data/install-profiles/recovery-app.json",
+      "manifestSha256": "0cd5f9a4b90355c92ef4ef1d18d8d59781597ac94f58bb65e0e4258805e318d5",
+      "enabled": false,
+      "blockedReasons": [
+        "Public profile activation requires explicit PO approval; no local hardware-test permit is exported."
+      ]
+    },
+    {
+      "id": "recovery-factory",
+      "route": "recovery",
+      "title": "Factory Recovery",
+      "manifestPath": "data/install-profiles/recovery-factory.json",
+      "manifestSha256": "166e6e400e00bfed56bc859ac77070f217225d4738b8b6f084e68b564f890168",
+      "enabled": false,
+      "blockedReasons": [
+        "Public profile activation requires explicit PO approval; no local hardware-test permit is exported."
+      ]
+    }
+  ]
 }

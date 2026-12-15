@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "package": "framework-arduinoespressif32",
+  "packageVersion": "3.20006.221224",
+  "arduinoVersion": "2.0.6",
+  "upstreamReference": "https://github.com/espressif/arduino-esp32/blob/2.0.17/cores/esp32/esp32-hal-tinyusb.c",
+  "target": "cores/esp32/esp32-hal-tinyusb.c",
+  "beforeSha256": "be788c8b4be7d810e235e9d3840da3fd504d6acf0ebc18c243d80c943dd64ac0",
+  "afterSha256": "ab9279d60dddfe9614e90501399216732eaace08abe51712e426f99893dbc1ac",
+  "halHeader": "tools/sdk/esp32s3/include/hal/esp32s3/include/hal/usb_phy_ll.h",
+  "halHeaderSha256": "55c53d3f01ff463dd9a1fa3b15873099f1536e0df628fb98337c44e4463c7ea1",
+  "edits": [
+    {
+      "before": "#include \"hal/usb_serial_jtag_ll.h\"\n",
+      "after": "#include \"hal/usb_serial_jtag_ll.h\"\n#include \"hal/usb_phy_ll.h\"\n"
+    },
+    {
+      "before": "    // Initialize CDC+JTAG ISR to listen for BUS_RESET\n",
+      "after": "    // Initialize CDC+JTAG ISR to listen for BUS_RESET\n    usb_phy_ll_int_jtag_enable(&USB_SERIAL_JTAG);\n"
+    }
+  ],
+  "scope": "Only the upstream ESP32-S3 internal PHY enable; no framework upgrade."
+}

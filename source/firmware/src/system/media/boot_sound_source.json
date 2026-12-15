@@ -1,0 +1,12 @@
+{
+  "source": "assets\\audio\\PussyKit_New_Boot_PCM_22050Hz.wav",
+  "source_sha256": "cb2fa4338c4533e857261cca48fa16303ac91e31a8ba07277fa4d38a8d557de3",
+  "pcm_bytes": 126720,
+  "pcm_sha256": "39307bca9af84058659dce7091a5d4c4d29512dabe4586487ff43385158b9a34",
+  "sample_rate": 22050,
+  "channels": 1,
+  "bits": 16,
+  "frames": 63360,
+  "duration_ms": 2873,
+  "provenance": "PO-approved boot WAV; see assets/audio/PussyKit_New_Boot_conversion.json"
+}
