@@ -1,0 +1,18 @@
+{
+  "version": "v0.5.0",
+  "firmwareBaseline": "v0.4.69-dev",
+  "firmwareRuntimeVersion": "v0.4.69-dev",
+  "firmwareSha256": "7d914b6c621b815587f2e51c4199df40e34610b8765fbad97fd40e215f96a2dd",
+  "assets": [
+    {
+      "file": "source/third-party/IRremoteESP8266-2.8.6-exact-v0.4.69-source.zip",
+      "sha256": "d0725e95e406ec6efccf0cf905e939b0028a83354bb241be902064530dacb907",
+      "bytes": 6447500,
+      "publicUrl": null
+    }
+  ],
+  "sourceIncluded": true,
+  "publicationHold": true,
+  "fullDeviceRestoreEnabled": false,
+  "sourceScope": "Exact complete LGPL dependency only; full application source withheld"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "betaVersion": "v0.5.0",
+  "firmwareBaseline": "v0.4.69-dev",
+  "flashEnabled": false,
+  "imagesApproved": false,
+  "hardwareCompatibilityApproved": false,
+  "distributionRightsApproved": false,
+  "manifestUrl": null,
+  "parts": [],
+  "fullDeviceRestoreEnabled": false,
+  "fullDeviceRestoreReason": "Not accepted for public beta. No full-device backup upload, erase or restoration route is distributed.",
+  "publicationHold": true
+}

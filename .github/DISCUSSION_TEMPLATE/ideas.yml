@@ -1,0 +1,8 @@
+title: "[Idea] "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea and use case
+    validations:
+      required: true

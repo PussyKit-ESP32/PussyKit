@@ -1,0 +1,129 @@
+{
+  "categories": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started"
+    },
+    {
+      "id": "application-guides",
+      "title": "Application Guides"
+    },
+    {
+      "id": "system-settings",
+      "title": "System & Settings"
+    },
+    {
+      "id": "developer-center",
+      "title": "Developer Center"
+    },
+    {
+      "id": "updates-recovery",
+      "title": "Updates & Recovery"
+    },
+    {
+      "id": "compatibility-faq",
+      "title": "Compatibility & FAQ"
+    },
+    {
+      "id": "licenses-credits",
+      "title": "Licenses & Credits"
+    }
+  ],
+  "documents": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "file": "getting-started.md"
+    },
+    {
+      "id": "application-guides",
+      "title": "Application Guides",
+      "file": "application-guides.md"
+    },
+    {
+      "id": "system-settings",
+      "title": "System & Settings",
+      "file": "system-settings.md"
+    },
+    {
+      "id": "developer-center",
+      "title": "Developer Center",
+      "file": "developer-center.md"
+    },
+    {
+      "id": "updates-recovery",
+      "title": "Updates & Recovery",
+      "file": "updates-recovery.md"
+    },
+    {
+      "id": "compatibility-faq",
+      "title": "Compatibility & FAQ",
+      "file": "compatibility-faq.md"
+    },
+    {
+      "id": "licenses-credits",
+      "title": "Licenses & Credits",
+      "file": "licenses-credits.md"
+    },
+    {
+      "id": "windows-companion",
+      "title": "PussyPulse Windows Companion",
+      "file": "windows-companion.md"
+    },
+    {
+      "id": "changelog",
+      "title": "Development Changelog",
+      "file": "changelog.md"
+    },
+    {
+      "id": "community-guide",
+      "title": "Contribution Guidance",
+      "file": "community-guide.md"
+    },
+    {
+      "id": "security",
+      "title": "Security Policy",
+      "file": "security.md"
+    },
+    {
+      "id": "pussysense",
+      "title": "PussySense",
+      "file": "pussysense.md"
+    },
+    {
+      "id": "pussysnatcher",
+      "title": "PussySnatcher",
+      "file": "pussysnatcher.md"
+    },
+    {
+      "id": "pussyink",
+      "title": "PussyInk",
+      "file": "pussyink.md"
+    },
+    {
+      "id": "pussypulse",
+      "title": "PussyPulse",
+      "file": "pussypulse.md"
+    },
+    {
+      "id": "pussyfox",
+      "title": "PussyFox",
+      "file": "pussyfox.md"
+    },
+    {
+      "id": "pussywifi",
+      "title": "PussyWiFi",
+      "file": "pussywifi.md"
+    },
+    {
+      "id": "pussyloot",
+      "title": "PussyLoot",
+      "file": "pussyloot.md"
+    },
+    {
+      "id": "capture",
+      "title": "Capture",
+      "file": "capture.md"
+    }
+  ]
+}

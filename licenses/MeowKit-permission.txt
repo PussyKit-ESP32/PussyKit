@@ -1,0 +1,20 @@
+Evidence provenance: supplied verbatim by the Product Owner on 2026-12-15. Original message date/channel is not asserted. Applies only to code owned by MeowKit; not a blanket grant for third-party work.
+
+Hi!
+
+Thank you for sharing PussyKit with me, and for taking the time to respect the rights of the original developers.
+
+As the founder of MeowKit and the initiator of its open-source firmware project, I'm genuinely happy to see independent community firmware like yours emerge.
+
+I believe MeowKit should be more than just a hardware product. It should be an open platform where everyone can explore, experiment, create, and share their ideas.
+
+You have my support in modifying and redistributing the firmware code that we own, including your modified source code and compiled firmware binaries. Please retain the original copyright notices, credit the original contributors, comply with all applicable third-party licenses, and clearly identify PussyKit as independent community firmware.
+
+I would love to see different firmware projects, ideas, and perspectives flourish within the MeowKit ecosystem, helping more people learn, create, and inspire one another.
+
+Please share your GitHub repository with us once it's released. I'm looking forward to seeing what you've created!
+
+Keep creating!
+
+Mingo
+Founder of MeowKit

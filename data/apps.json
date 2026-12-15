@@ -1,0 +1,761 @@
+{
+  "baseline": "v0.5.0 beta candidate",
+  "apps": [
+    {
+      "id": "pussysense",
+      "name": "PussySense",
+      "kind": "collection",
+      "tag": "Observe & understand",
+      "intro": "Read the signals. Keep the evidence. A passive observation workspace for your MeowKit.",
+      "features": [
+        "Passive Wi-Fi, BLE and supported IR observations",
+        "Detection rules, retained evidence and Cat Alarm",
+        "Session logging and bounded export"
+      ],
+      "requirements": [
+        "MeowKit ESP32-S3",
+        "SD card for stored evidence"
+      ],
+      "limitations": [
+        "Signals are evidence, not proof of a specific tool or attacker.",
+        "v0.4.65 hardware acceptance is deferred."
+      ],
+      "screens": [
+        "sense",
+        "sense-evidence"
+      ],
+      "status": "Software tested \u00b7 hardware review open",
+      "doc": "pussysense",
+      "publicDownload": false
+    },
+    {
+      "id": "pussysnatcher",
+      "name": "PussySnatcher",
+      "kind": "collection",
+      "tag": "Test your own lab",
+      "intro": "Inspect an authorized lab portal and run a controlled sequence of fictitious form submissions.",
+      "features": [
+        "AP and target selection; HTTP form inspection",
+        "Selectable bounded counts: 1, 2, 5, 10, 20 or 40",
+        "Live activity, STOP, CSV and JSON records"
+      ],
+      "requirements": [
+        "Explicitly authorized lab portal",
+        "Compatible HTTP form or endpoint; SD for exports"
+      ],
+      "limitations": [
+        "Historical v0.4.53 manual tests: three routes passed; Marauder was partial.",
+        "No claim of universal portal support or four-portal acceptance."
+      ],
+      "screens": [
+        "snatcher"
+      ],
+      "status": "Historical portal results \u00b7 current hardware review open",
+      "doc": "pussysnatcher",
+      "publicDownload": false
+    },
+    {
+      "id": "pussyink",
+      "name": "PussyInk",
+      "kind": "collection",
+      "tag": "From pocket to paper",
+      "intro": "Select a TXT file on SD and print directly to a compatible network printer. No Windows print server.",
+      "features": [
+        "Bounded TCP 9100 / 631 / 515 and mDNS discovery",
+        "TXT browsing, preview and printer capability checks",
+        "Native IPP / PWG Raster; existing PS/PCL paths when supported"
+      ],
+      "requirements": [
+        "SD card with /PussyInk TXT files",
+        "Authorized local Wi-Fi and compatible printer"
+      ],
+      "limitations": [
+        "Canon TS5050 native printing was PO-accepted on v0.4.64, not v0.4.65.",
+        "Other printers and formats are not automatically accepted.",
+        "USB continuity and final IPP-job observability remain open findings."
+      ],
+      "screens": [
+        "ink",
+        "ink-preview"
+      ],
+      "status": "Native Canon printing accepted on v0.4.64 \u00b7 .65 untested",
+      "doc": "pussyink",
+      "publicDownload": false
+    },
+    {
+      "id": "pussypulse",
+      "name": "PussyPulse",
+      "kind": "collection",
+      "tag": "Your PC, at a glance",
+      "intro": "Bring your Windows measurements to a small, dedicated MeowKit dashboard.",
+      "features": [
+        "Standalone Windows Companion; no separate Python install",
+        "CPU, RAM, GPU, disk, network and available sensors",
+        "Two-second scheduling, five-minute history and reconnect"
+      ],
+      "requirements": [
+        "Windows x64 Companion",
+        "Compatible USB protocol/capabilities and data cable"
+      ],
+      "limitations": [
+        "Unavailable temperatures, fans or other sensors show N/A.",
+        "Historical Windows sampling passed; USB delivery acknowledgements were partial.",
+        "Autostart is optional and off by default."
+      ],
+      "screens": [
+        "pulse",
+        "pulse-menu"
+      ],
+      "status": "Windows/runtime partial acceptance \u00b7 USB delivery finding open",
+      "doc": "pussypulse",
+      "publicDownload": false
+    },
+    {
+      "id": "pussyfox",
+      "name": "PussyFox",
+      "kind": "collection",
+      "tag": "Follow the signal",
+      "intro": "Follow a selected or transferred target using measured signal strength and clear freshness states.",
+      "features": [
+        "Target selection and PussySense handoff",
+        "RSSI, trend and unknown/lost signal states",
+        "Receive-only operation and clear pause/resume"
+      ],
+      "requirements": [
+        "MeowKit radio",
+        "An observable supported target"
+      ],
+      "limitations": [
+        "RSSI is not an exact distance or direction.",
+        "Full hardware acceptance remains open."
+      ],
+      "screens": [
+        "fox",
+        "fox-unknown"
+      ],
+      "status": "Software tested \u00b7 hardware review open",
+      "doc": "pussyfox",
+      "publicDownload": false
+    },
+    {
+      "id": "pussywifi",
+      "name": "PussyWiFi",
+      "kind": "collection",
+      "tag": "Know your surroundings",
+      "intro": "Explore nearby 2.4 GHz access points and the details they actually advertise.",
+      "features": [
+        "Passive AP list and advertised detail sections",
+        "Filters, sorting and channel context",
+        "Shared receive-only scanner and session recording"
+      ],
+      "requirements": [
+        "MeowKit 2.4 GHz radio",
+        "SD for session recording"
+      ],
+      "limitations": [
+        "Missing fields remain unknown.",
+        "No complete AP fingerprint or broad client/frame-analysis claim."
+      ],
+      "screens": [
+        "wifi",
+        "wifi-channels"
+      ],
+      "status": "Software tested \u00b7 hardware review open",
+      "doc": "pussywifi",
+      "publicDownload": false
+    },
+    {
+      "id": "pussyloot",
+      "name": "PussyLoot",
+      "kind": "collection",
+      "tag": "Keep the useful bits",
+      "intro": "Return to saved sessions and alarm evidence without turning a record into a guess.",
+      "features": [
+        "Session list, sorting and filtering",
+        "Stored alarm details and bounded history pages",
+        "Existing storage and retention controls"
+      ],
+      "requirements": [
+        "SD with compatible saved sessions"
+      ],
+      "limitations": [
+        "Viewing stored evidence is not a new live observation.",
+        "No automatic destructive cleanup is implied."
+      ],
+      "screens": [
+        "loot",
+        "loot-detail"
+      ],
+      "status": "Software tested \u00b7 hardware review open",
+      "doc": "pussyloot",
+      "publicDownload": false
+    },
+    {
+      "id": "capture",
+      "name": "Capture",
+      "kind": "collection",
+      "tag": "Record what is observed",
+      "intro": "Keep bounded management-frame evidence for your own authorized analysis.",
+      "features": [
+        "SD PCAP recording of supported management frames",
+        "Session state, stop and resource cleanup"
+      ],
+      "requirements": [
+        "SD card",
+        "Authorized radio environment"
+      ],
+      "limitations": [
+        "Not unrestricted packet or payload capture.",
+        "Hardware acceptance remains open."
+      ],
+      "screens": [
+        "capture"
+      ],
+      "status": "Software tested \u00b7 hardware review open",
+      "doc": "capture",
+      "publicDownload": false
+    },
+    {
+      "id": "usb-dev",
+      "name": "USB Dev",
+      "kind": "collection",
+      "tag": "A trusted connection",
+      "intro": "A developer interface for observing and controlling supported workflows through USB.",
+      "features": [
+        "HELLO/CAPS identification and runtime observation",
+        "Screen/state, logs and supported export",
+        "Trusted sessions and bounded, policy-controlled input"
+      ],
+      "requirements": [
+        "USB data cable",
+        "Physical dev-session enable; trusted pairing for active control",
+        "Existing Windows controller for supported actions"
+      ],
+      "limitations": [
+        "Not every application allows remote input.",
+        "No arbitrary device shell or automatic flash permission."
+      ],
+      "screens": [
+        "usb"
+      ],
+      "status": "Historical v0.4.52 control evidence \u00b7 .65 review open",
+      "doc": "developer-center",
+      "publicDownload": false
+    },
+    {
+      "id": "matrix-rain",
+      "name": "Matrix Rain",
+      "kind": "builtin",
+      "tag": "Adapted upstream app",
+      "intro": "Digital-rain animation.",
+      "features": [
+        "Digital-rain animation."
+      ],
+      "requirements": [
+        "MeowKit; app-specific USB/BLE/SD requirements"
+      ],
+      "limitations": [
+        "Hardware acceptance for v0.4.65 is deferred."
+      ],
+      "screens": [],
+      "status": "Included in build \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "vu-meter",
+      "name": "VU Meter",
+      "kind": "builtin",
+      "tag": "Adapted upstream app",
+      "intro": "Microphone audio-level meter.",
+      "features": [
+        "Microphone audio-level meter."
+      ],
+      "requirements": [
+        "MeowKit; app-specific USB/BLE/SD requirements"
+      ],
+      "limitations": [
+        "Hardware acceptance for v0.4.65 is deferred."
+      ],
+      "screens": [],
+      "status": "Included in build \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "air-mouse",
+      "name": "Air Mouse",
+      "kind": "builtin",
+      "tag": "Adapted upstream app",
+      "intro": "IMU cursor control, clicks and touch-scroll over BLE HID.",
+      "features": [
+        "IMU cursor control, clicks and touch-scroll over BLE HID."
+      ],
+      "requirements": [
+        "MeowKit; app-specific USB/BLE/SD requirements"
+      ],
+      "limitations": [
+        "Hardware acceptance for v0.4.65 is deferred."
+      ],
+      "screens": [],
+      "status": "Included in build \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "ble-spam",
+      "name": "BLE Spam",
+      "kind": "builtin",
+      "tag": "Adapted upstream app",
+      "intro": "BLE advertisement testing in an authorized environment.",
+      "features": [
+        "BLE advertisement testing in an authorized environment."
+      ],
+      "requirements": [
+        "MeowKit; app-specific USB/BLE/SD requirements"
+      ],
+      "limitations": [
+        "Hardware acceptance for v0.4.65 is deferred."
+      ],
+      "screens": [],
+      "status": "Included in build \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "bad-usb",
+      "name": "Bad USB",
+      "kind": "builtin",
+      "tag": "Adapted upstream app",
+      "intro": "Local DuckyScript execution through USB HID or BLE keyboard.",
+      "features": [
+        "Local DuckyScript execution through USB HID or BLE keyboard."
+      ],
+      "requirements": [
+        "MeowKit; app-specific USB/BLE/SD requirements"
+      ],
+      "limitations": [
+        "Hardware acceptance for v0.4.65 is deferred."
+      ],
+      "screens": [],
+      "status": "Included in build \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "infrared",
+      "name": "Infrared",
+      "kind": "builtin",
+      "tag": "Adapted upstream app",
+      "intro": "Receive, store and send IR signals; universal remote workflows.",
+      "features": [
+        "Receive, store and send IR signals; universal remote workflows."
+      ],
+      "requirements": [
+        "MeowKit; app-specific USB/BLE/SD requirements"
+      ],
+      "limitations": [
+        "Hardware acceptance for v0.4.65 is deferred."
+      ],
+      "screens": [],
+      "status": "Included in build \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "meowgotchi",
+      "name": "MeowGotchi",
+      "kind": "builtin",
+      "tag": "Adapted upstream app",
+      "intro": "Wi-Fi hunter with handshake capture and optional deauthentication.",
+      "features": [
+        "Wi-Fi hunter with handshake capture and optional deauthentication."
+      ],
+      "requirements": [
+        "MeowKit; app-specific USB/BLE/SD requirements"
+      ],
+      "limitations": [
+        "Hardware acceptance for v0.4.65 is deferred."
+      ],
+      "screens": [],
+      "status": "Included in build \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "script-runner",
+      "name": "Script Runner",
+      "kind": "builtin",
+      "tag": "Adapted upstream app",
+      "intro": "Run local Berry .be scripts from SD.",
+      "features": [
+        "Run local Berry .be scripts from SD."
+      ],
+      "requirements": [
+        "MeowKit; app-specific USB/BLE/SD requirements"
+      ],
+      "limitations": [
+        "Hardware acceptance for v0.4.65 is deferred."
+      ],
+      "screens": [],
+      "status": "Included in build \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "app-manager",
+      "name": "App manager",
+      "kind": "builtin",
+      "tag": "Adapted upstream app",
+      "intro": "Optional local Lua package discovery and execution with existing resource limits.",
+      "features": [
+        "Optional local Lua package discovery and execution with existing resource limits."
+      ],
+      "requirements": [
+        "MeowKit; app-specific USB/BLE/SD requirements"
+      ],
+      "limitations": [
+        "Hardware acceptance for v0.4.65 is deferred.",
+        "Opt-in: not registered when Lua apps are disabled."
+      ],
+      "screens": [],
+      "status": "Included in build \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "wifianalyzer",
+      "name": "WiFi Analyzer",
+      "kind": "sd",
+      "tag": "Optional SD package",
+      "intro": "Passive access-point analysis.",
+      "features": [
+        "Passive access-point analysis."
+      ],
+      "requirements": [
+        "Matching local SD package and existing trust/ABI controls"
+      ],
+      "limitations": [
+        "Package presence does not mean installed or hardware accepted."
+      ],
+      "screens": [],
+      "status": "Package present \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "deauthdetect",
+      "name": "Deauth Detect",
+      "kind": "sd",
+      "tag": "Optional SD package",
+      "intro": "Deauthentication/disassociation observation.",
+      "features": [
+        "Deauthentication/disassociation observation."
+      ],
+      "requirements": [
+        "Matching local SD package and existing trust/ABI controls"
+      ],
+      "limitations": [
+        "Package presence does not mean installed or hardware accepted."
+      ],
+      "screens": [],
+      "status": "Package present \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "probesniffer",
+      "name": "Probe Sniffer",
+      "kind": "sd",
+      "tag": "Optional SD package",
+      "intro": "Probe-request observation.",
+      "features": [
+        "Probe-request observation."
+      ],
+      "requirements": [
+        "Matching local SD package and existing trust/ABI controls"
+      ],
+      "limitations": [
+        "Package presence does not mean installed or hardware accepted."
+      ],
+      "screens": [],
+      "status": "Package present \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "rogueradar",
+      "name": "Rogue Radar",
+      "kind": "sd",
+      "tag": "Optional SD package",
+      "intro": "Suspicious Wi-Fi advertisement/behavior observations.",
+      "features": [
+        "Suspicious Wi-Fi advertisement/behavior observations."
+      ],
+      "requirements": [
+        "Matching local SD package and existing trust/ABI controls"
+      ],
+      "limitations": [
+        "Package presence does not mean installed or hardware accepted."
+      ],
+      "screens": [],
+      "status": "Package present \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "blespamdetect",
+      "name": "BLE Spam Detect",
+      "kind": "sd",
+      "tag": "Optional SD package",
+      "intro": "BLE advertisement-pattern detection.",
+      "features": [
+        "BLE advertisement-pattern detection."
+      ],
+      "requirements": [
+        "Matching local SD package and existing trust/ABI controls"
+      ],
+      "limitations": [
+        "Package presence does not mean installed or hardware accepted."
+      ],
+      "screens": [],
+      "status": "Package present \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "trackerdetect",
+      "name": "Tracker Detect",
+      "kind": "sd",
+      "tag": "Optional SD package",
+      "intro": "BLE tracker observations.",
+      "features": [
+        "BLE tracker observations."
+      ],
+      "requirements": [
+        "Matching local SD package and existing trust/ABI controls"
+      ],
+      "limitations": [
+        "Package presence does not mean installed or hardware accepted."
+      ],
+      "screens": [],
+      "status": "Package present \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "meowplayer",
+      "name": "MeowPlayer",
+      "kind": "sd",
+      "tag": "Optional SD package",
+      "intro": "SD audio playback.",
+      "features": [
+        "SD audio playback."
+      ],
+      "requirements": [
+        "Matching local SD package and existing trust/ABI controls"
+      ],
+      "limitations": [
+        "Package presence does not mean installed or hardware accepted."
+      ],
+      "screens": [],
+      "status": "Package present \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "hello-meow",
+      "name": "Hello Meow",
+      "kind": "sd",
+      "tag": "Optional SD package",
+      "intro": "Local Lua UI/system demonstration.",
+      "features": [
+        "Local Lua UI/system demonstration."
+      ],
+      "requirements": [
+        "Matching local SD package and existing trust/ABI controls"
+      ],
+      "limitations": [
+        "Package presence does not mean installed or hardware accepted."
+      ],
+      "screens": [],
+      "status": "Package present \u00b7 hardware acceptance open",
+      "doc": "application-guides",
+      "publicDownload": false
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "kind": "system",
+      "tag": "System tool",
+      "intro": "Display, sound, connectivity, time, system, backup and feature settings.",
+      "features": [
+        "Display, sound, connectivity, time, system, backup and feature settings."
+      ],
+      "requirements": [
+        "App-specific device and storage requirements"
+      ],
+      "limitations": [
+        "Not a separate public download.",
+        "Hardware review for v0.4.65 is deferred."
+      ],
+      "screens": [
+        "settings"
+      ],
+      "status": "Software tested \u00b7 hardware review open",
+      "doc": "system-settings",
+      "publicDownload": false
+    },
+    {
+      "id": "clock",
+      "name": "Clock",
+      "kind": "system",
+      "tag": "System tool",
+      "intro": "Clock display and existing date/time controls.",
+      "features": [
+        "Clock display and existing date/time controls."
+      ],
+      "requirements": [
+        "App-specific device and storage requirements"
+      ],
+      "limitations": [
+        "Not a separate public download.",
+        "Hardware review for v0.4.65 is deferred."
+      ],
+      "screens": [
+        "clock"
+      ],
+      "status": "Software tested \u00b7 hardware review open",
+      "doc": "system-settings",
+      "publicDownload": false
+    },
+    {
+      "id": "files",
+      "name": "Files",
+      "kind": "system",
+      "tag": "System tool",
+      "intro": "Browse SD files through the existing system interface.",
+      "features": [
+        "Browse SD files through the existing system interface."
+      ],
+      "requirements": [
+        "App-specific device and storage requirements"
+      ],
+      "limitations": [
+        "Not a separate public download.",
+        "Hardware review for v0.4.65 is deferred."
+      ],
+      "screens": [
+        "files"
+      ],
+      "status": "Software tested \u00b7 hardware review open",
+      "doc": "system-settings",
+      "publicDownload": false
+    },
+    {
+      "id": "usb-sd",
+      "name": "USB SD",
+      "kind": "system",
+      "tag": "System tool",
+      "intro": "Expose the SD through the existing USB mass-storage mode.",
+      "features": [
+        "Expose the SD through the existing USB mass-storage mode."
+      ],
+      "requirements": [
+        "App-specific device and storage requirements"
+      ],
+      "limitations": [
+        "Not a separate public download.",
+        "Hardware review for v0.4.65 is deferred."
+      ],
+      "screens": [],
+      "status": "Software tested \u00b7 hardware review open",
+      "doc": "system-settings",
+      "publicDownload": false
+    },
+    {
+      "id": "firmware",
+      "name": "Firmware",
+      "kind": "system",
+      "tag": "System tool",
+      "intro": "Unavailable online/SD updates and physically confirmed USB download mode.",
+      "features": [
+        "Unavailable online/SD updates and physically confirmed USB download mode."
+      ],
+      "requirements": [
+        "App-specific device and storage requirements"
+      ],
+      "limitations": [
+        "Not a separate public download.",
+        "Hardware review for v0.4.65 is deferred."
+      ],
+      "screens": [],
+      "status": "Software tested \u00b7 hardware review open",
+      "doc": "system-settings",
+      "publicDownload": false
+    },
+    {
+      "id": "backup",
+      "name": "Backup / Restore",
+      "kind": "system",
+      "tag": "System tool",
+      "intro": "Existing SD settings backup and restore.",
+      "features": [
+        "Existing SD settings backup and restore."
+      ],
+      "requirements": [
+        "App-specific device and storage requirements"
+      ],
+      "limitations": [
+        "Not a separate public download.",
+        "Hardware review for v0.4.65 is deferred."
+      ],
+      "screens": [],
+      "status": "Software tested \u00b7 hardware review open",
+      "doc": "system-settings",
+      "publicDownload": false
+    },
+    {
+      "id": "screen-lock",
+      "name": "Screen lock",
+      "kind": "system",
+      "tag": "System tool",
+      "intro": "Block accidental input through the existing lock workflow.",
+      "features": [
+        "Block accidental input through the existing lock workflow."
+      ],
+      "requirements": [
+        "App-specific device and storage requirements"
+      ],
+      "limitations": [
+        "Not a separate public download.",
+        "Hardware review for v0.4.65 is deferred."
+      ],
+      "screens": [],
+      "status": "Software tested \u00b7 hardware review open",
+      "doc": "system-settings",
+      "publicDownload": false
+    },
+    {
+      "id": "xp",
+      "name": "XP",
+      "kind": "system",
+      "tag": "System tool",
+      "intro": "Existing experience/level administration.",
+      "features": [
+        "Existing experience/level administration."
+      ],
+      "requirements": [
+        "App-specific device and storage requirements"
+      ],
+      "limitations": [
+        "Not a separate public download.",
+        "Hardware review for v0.4.65 is deferred."
+      ],
+      "screens": [],
+      "status": "Software tested \u00b7 hardware review open",
+      "doc": "system-settings",
+      "publicDownload": false
+    }
+  ]
+}

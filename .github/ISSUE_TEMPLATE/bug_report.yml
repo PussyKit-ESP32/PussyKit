@@ -1,0 +1,21 @@
+name: Bug report
+description: Report reproducible behavior with sanitized evidence.
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Firmware / Companion version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps, expected behavior and actual result
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized evidence
+      description: Label host versus hardware. No secrets, private identifiers or raw lab logs.

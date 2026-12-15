@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Community discussions
+    url: https://github.com/PussyKit-ESP32/PussyKit/discussions
+    about: Questions, ideas and beta feedback.

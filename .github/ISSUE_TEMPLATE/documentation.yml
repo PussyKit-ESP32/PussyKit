@@ -1,0 +1,9 @@
+name: Documentation correction
+description: Propose a factual, source-based correction.
+body:
+  - type: textarea
+    id: correction
+    attributes:
+      label: Page, correction and supporting source
+    validations:
+      required: true

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "baseline": "v0.4.69-dev",
+  "publicationHold": true,
+  "githubReleaseBase": "https://github.com/PussyKit-ESP32/PussyKit/releases",
+  "categories": [
+    {
+      "id": "firmware",
+      "name": "Firmware",
+      "version": "v0.5.0 candidate / runtime v0.4.69-dev",
+      "state": "Withheld: distribution clearance incomplete",
+      "publicApproved": false,
+      "url": null,
+      "sha256": "7d914b6c621b815587f2e51c4199df40e34610b8765fbad97fd40e215f96a2dd",
+      "note": "Existing .69 image only; no v0.5.0 firmware was built or relabeled."
+    },
+    {
+      "id": "windows",
+      "name": "Windows",
+      "version": "PussyPulse 1.0.1-dev",
+      "state": "Companion prepared · public distribution held",
+      "publicApproved": false,
+      "url": null,
+      "note": "Standalone Windows x64 application. Protocol/capability compatibility; no hard firmware-version allowlist."
+    },
+    {
+      "id": "sd-apps",
+      "name": "SD Apps",
+      "version": null,
+      "state": "Optional packages · rights and compatibility review pending",
+      "publicApproved": false,
+      "url": null,
+      "note": "Do not bundle unclear binaries or bypass existing signature checks."
+    },
+    {
+      "id": "changelog",
+      "name": "Changelog",
+      "version": "v0.5.0 beta candidate",
+      "state": "Read the local development notes",
+      "publicApproved": false,
+      "url": null,
+      "doc": "changelog",
+      "note": "Development notes are not a public release announcement."
+    }
+  ],
+  "betaVersion": "v0.5.0"
+}
