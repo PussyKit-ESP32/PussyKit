@@ -7,7 +7,7 @@ Website: https://pussykit-esp32.github.io/PussyKit/
 
 Includes all existing application source/functionality, firmware components, Windows PussyPulse 1.0.1-dev with matching source, used Arduino source/PHY backport, exact compiled relink materials, licenses/credits and recorded MeowKit permission. Retain the complete corresponding source/framework/relink materials with firmware distributions. Component conditions and frozen rights uncertainties are published in licenses/; no new third-party grant is claimed.
 
-**Browser flashing is NOT activated:** execution remains restricted by existing localhost-only, time-bound, device-bound test authorization. GitHub Pages can display the installer and read-only interface, but public writes are blocked. No guard bypass, new code, automatic retry or hardware test was introduced. Full-device recovery is excluded from beta.
+**Browser installer:** approved First Installation, Update/explicit reinstall, App-only and Factory Recovery use physical BOOT, explicit confirmation and a one-hour, one-attempt authorization bound to the verified selected device on the official HTTPS project. Backup, integrity, chip/partition and write/readback/runtime protections are retained. Full-device recovery is excluded from beta.
 
 Download the app image only for the documented MeowKit ESP32-S3 N16R8 app1 layout (0x800000). Bootloader/partition/OTA files are not a device backup. Do not use any artifact to overwrite user settings without the appropriate documented installation procedure. No flash is executed by this release action.
 

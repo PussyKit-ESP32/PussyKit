@@ -63,7 +63,6 @@
   "fullDeviceRestoreEnabled": false,
   "publicationDecisionOwner": "Product Owner",
   "publicationApprovedByPO": true,
-  "browserFlashEnabled": false,
-  "browserFlashBlocker": "LOCAL_TEST_ORIGIN / loopback-only test permits",
+  "browserFlashEnabled": true,
   "releaseUrl": "https://github.com/PussyKit-ESP32/PussyKit/releases/tag/v0.5.0-beta"
 }

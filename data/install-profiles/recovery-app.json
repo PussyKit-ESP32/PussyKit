@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "fixture": false,
-  "enabled": false,
+  "enabled": true,
   "mode": "recovery-app",
   "hardware": "MeowKit-ESP32-S3-N16R8",
   "version": "v0.4.69-dev",
@@ -32,13 +32,12 @@
     }
   ],
   "approvals": {
-    "images": false,
-    "hardware": false,
-    "rights": false,
-    "po": false
+    "images": true,
+    "hardware": true,
+    "rights": true,
+    "po": true
   },
-  "blockedReasons": [
-    "Public profile activation requires explicit PO approval; no local hardware-test permit is exported."
-  ],
-  "publicationHold": true
+  "blockedReasons": [],
+  "publicationHold": false,
+  "publicAuthorization": true
 }

@@ -77,6 +77,6 @@ PussyKit v0.5.0 Beta is the distribution release. **The compiled firmware identi
 - [Issues](https://github.com/PussyKit-ESP32/PussyKit/issues) · [Discussions](https://github.com/PussyKit-ESP32/PussyKit/discussions)
 - [Source and component conditions](licenses/DISTRIBUTION-SCOPE.md) · [Recorded MeowKit permission](licenses/MeowKit-permission.txt)
 
-**Browser flashing is unavailable:** the existing authorizations are restricted to time-limited, device-bound localhost tests. No guard is bypassed or relaxed for GitHub Pages. Full-device restoration remains excluded. Do not treat the browser simulation as hardware acceptance.
+**Browser installer:** First Installation, Update/explicit reinstall, App-only Recovery and Factory Recovery are enabled only on the official HTTPS site. Physical BOOT and explicit confirmation are required; integrity, device, backup and write protections remain. Full-device restoration remains excluded. Do not treat the browser simulation as hardware acceptance.
 
 Original application functionality is unchanged. The license-research phase is closed; the recorded rights uncertainties remain visible and are not represented as a new third-party grant. The Product Owner authorized this publication. Download the complete source, used-framework sources and relink materials together with any firmware binary. Large archives/executables are attached to Releases rather than committed to ordinary Git.

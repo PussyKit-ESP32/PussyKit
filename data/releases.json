@@ -46,9 +46,9 @@
   "betaVersion": "v0.5.0",
   "webUpdater": {
     "manifestPath": "data/web-updater-v0.4.69-dev.json",
-    "manifestSha256": "aff08ecc1595b8854a855d9c3181f72062d043ee495f4e303e2fc50c9f0c147a",
+    "manifestSha256": "11714020def36eaf77702484f6b898dde3a49e49089b1cdef449fae474f79662",
     "version": "v0.4.69-dev",
-    "physicalFlashApproved": false
+    "physicalFlashApproved": true
   },
   "installationProfiles": [
     {
@@ -56,33 +56,27 @@
       "route": "first",
       "title": "First Installation",
       "manifestPath": "data/install-profiles/factory-first.json",
-      "manifestSha256": "52c110bac29c61c89195a34459d2401aa09cf81cf56feaf6f12938f01e9a4dbb",
-      "enabled": false,
-      "blockedReasons": [
-        "Public profile activation requires explicit PO approval; no local hardware-test permit is exported."
-      ]
+      "manifestSha256": "49e494a824161831412af5747a8af97ae78be77d4b8d7fe3c7923c9e1e7b23fa",
+      "enabled": true,
+      "blockedReasons": []
     },
     {
       "id": "recovery-app",
       "route": "recovery",
       "title": "App-only Recovery",
       "manifestPath": "data/install-profiles/recovery-app.json",
-      "manifestSha256": "0cd5f9a4b90355c92ef4ef1d18d8d59781597ac94f58bb65e0e4258805e318d5",
-      "enabled": false,
-      "blockedReasons": [
-        "Public profile activation requires explicit PO approval; no local hardware-test permit is exported."
-      ]
+      "manifestSha256": "08ccf4e39e7074034b66524026ac085cb9c4ccbb8229632666df8f90037a5dff",
+      "enabled": true,
+      "blockedReasons": []
     },
     {
       "id": "recovery-factory",
       "route": "recovery",
       "title": "Factory Recovery",
       "manifestPath": "data/install-profiles/recovery-factory.json",
-      "manifestSha256": "166e6e400e00bfed56bc859ac77070f217225d4738b8b6f084e68b564f890168",
-      "enabled": false,
-      "blockedReasons": [
-        "Public profile activation requires explicit PO approval; no local hardware-test permit is exported."
-      ]
+      "manifestSha256": "7b82e08de7c6eedf8bba503eb0b403ade24c125918ede2546adf1e098a8b1cbc",
+      "enabled": true,
+      "blockedReasons": []
     }
   ]
 }

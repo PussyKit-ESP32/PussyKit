@@ -39,10 +39,10 @@
     }
   ],
   "approvals": {
-    "hardware": false,
-    "rights": false,
-    "publication": false
+    "hardware": true,
+    "rights": true,
+    "publication": true
   },
   "sourceEvidenceSha256": "0f66219797c797bc71c8f435346655aa9fddfff79cbf5c24f6063766a5950ecf",
-  "publicationHold": true
+  "publicationHold": false
 }

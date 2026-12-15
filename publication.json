@@ -8,6 +8,5 @@
   "privateDistributionRepository": "https://github.com/PussyKit-ESP32/PussyKit",
   "fullDeviceRestoreEnabled": false,
   "publicationAuthorization": "PO launch instruction in current chat",
-  "browserFlashEnabled": false,
-  "browserFlashBlocker": "Existing loopback-only device-bound execution policy; no public authorization route implemented"
+  "browserFlashEnabled": true
 }
