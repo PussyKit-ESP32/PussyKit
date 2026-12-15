@@ -13,5 +13,5 @@ Firmware, website, Windows and hardware acceptance are separate scopes. Do not a
 - [Releases](https://github.com/PussyKit-ESP32/PussyKit/releases) — no cleared public downloads yet
 - [Future GitHub Pages website](https://pussykit-esp32.github.io/PussyKit/) — not published
 
-PUBLICATION-HOLD remains active. A configured address does not mean a service is publicly available.
+Publication has been authorized for v0.5.0 Beta; browser writes remain blocked remains active. A configured address does not mean a service is publicly available.
 
