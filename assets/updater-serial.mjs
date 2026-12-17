@@ -1,7 +1,7 @@
-import {isInstallPermit,beginInstallErase,beginInstallWrite,installWriteFinished,allowInstallDigest,installDigestFinished,requireInstallRestart,allowInstallRestart,installRestartFinished,allowInstallRuntime} from './update-authorization.mjs';
-import {beginWrite,writeFinished,allowDigest,digestFinished,allowRestart,requireRestartPermit,restartFinished,allowRuntime} from './update-authorization.mjs';
-import {UpdateError,requireThat,APP_OFFSET,mac,verifyHardware} from './updater-core.mjs';
-import {ESPLoader,Transport,md5,bytesToHex} from './vendor/esptool-0.7.0.mjs';
+import {isInstallPermit,beginInstallErase,beginInstallWrite,installWriteFinished,allowInstallDigest,installDigestFinished,requireInstallRestart,allowInstallRestart,installRestartFinished,allowInstallRuntime} from './update-authorization.mjs?v=w11-i2-20261217';
+import {beginWrite,writeFinished,allowDigest,digestFinished,allowRestart,requireRestartPermit,restartFinished,allowRuntime} from './update-authorization.mjs?v=w11-i2-20261217';
+import {UpdateError,requireThat,APP_OFFSET,mac,verifyHardware} from './updater-core.mjs?v=w11-i2-20261217';
+import {ESPLoader,Transport,md5,bytesToHex} from './vendor/esptool-0.7.0.mjs?v=w11-i2-20261217';
 export const PHYSICAL_FLASH_ALLOWED=false;
 export const md5Hex=bytes=>bytesToHex(md5(bytes));
 export const CONTROL_BUDGET_MS=20000;

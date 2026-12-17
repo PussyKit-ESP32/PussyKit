@@ -1,5 +1,5 @@
 /* Synthetic PKDEV2 counterpart. Never accesses navigator.serial. */
-import {claimTag,BootloaderFlow} from './bootloader-entry.mjs';
+import {claimTag,BootloaderFlow} from './bootloader-entry.mjs?v=w11-i2-20261217';
 export const syntheticCaps=()=>({protocol:2,firmware:'v0.0.2-dev',device:'020000000001',boot_id:'1'.repeat(32),challenge:'2'.repeat(32),control_enabled:true,paired:true,usb_download_entry:1});
 const reply=x=>'JSON2 '+btoa(JSON.stringify(x));
 export class FakeRuntime{

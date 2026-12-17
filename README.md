@@ -1,21 +1,20 @@
-# PussyKit v0.5.0 Beta
-
-Based on existing v0.4.69-dev. Runtime remains v0.4.69-dev; no new firmware has been built. Official beta distribution. Firmware runtime remains v0.4.69-dev.
-
 # PussyKit
 
-**Stay curious.** Independent firmware for MeowKit ESP32-S3.
+**Your MeowKit. New possibilities.** Independent, AI-assisted community firmware for MeowKit ESP32-S3. Cherry Bite. Stay curious.
 
-## Official project addresses
+Public release **v0.5.0 Beta** bundles existing firmware **v0.4.69-dev**. Application acceptance is scenario-specific; beta does not mean every feature is hardware-proven.
 
-- [PussyKit-ESP32 organization](https://github.com/PussyKit-ESP32)
-- [PussyKit distribution repository](https://github.com/PussyKit-ESP32/PussyKit) — currently private
-- [Issues](https://github.com/PussyKit-ESP32/PussyKit/issues)
-- [Discussions](https://github.com/PussyKit-ESP32/PussyKit/discussions) — activation and access not yet verified
-- [Releases](https://github.com/PussyKit-ESP32/PussyKit/releases) — no cleared public downloads yet
-- [Future GitHub Pages website](https://pussykit-esp32.github.io/PussyKit/) — not published
+- [Website](https://pussykit-esp32.github.io/PussyKit/) · [Install](https://pussykit-esp32.github.io/PussyKit/install.html)
+- [Releases, checksums, source and license materials](https://github.com/PussyKit-ESP32/PussyKit/releases/tag/v0.5.0-beta)
+- [User Guide](docs/getting-started.md) · [34-entry app catalog and guides](docs/application-guides.md) · [Developer Guide](docs/developer-center.md)
+- [Official MeowKit Discord](https://discord.com/invite/jSKvJXFmMM) · [Issues](https://github.com/PussyKit-ESP32/PussyKit/issues) · [Discussions](https://github.com/PussyKit-ESP32/PussyKit/discussions)
+- [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Licenses & Credits](docs/licenses-credits.md)
 
-PUBLICATION-HOLD remains active. A configured address does not mean a service is publicly available.
+## The PussyKit Collection
+
+PussySense, PussySnatcher, PussyInk, PussyPulse, PussyFox, PussyWiFi, PussyLoot, Capture and USB Dev. See each guide for equipment, settings, logging and limitations. Use active radio, portal and HID features only with explicit authorization.
+
+The browserinstaller offers guarded First Installation, Update and approved Recovery routes. Full-device restore is excluded. Read data-loss warnings and compatibility checks before connecting; this website change performs no hardware validation.
 
 ## The Story Behind PussyKit
 
@@ -64,19 +63,11 @@ Stay curious.
 
 This personal shoutout expresses appreciation and inspiration. It does not claim endorsement, code reuse or a license grant from these developers.
 
-## Technical attribution and licensing
 
-MeowKit-S3 base: mingolucky. Inherited FeralCat work: FeralDevs and contributors. Component authors and notices remain applicable. See [Licenses & Credits](docs/licenses-credits.md), [license status](LICENSE.md) and [third-party notices](THIRD_PARTY_NOTICES.md). Personal inspiration does not establish technical provenance, endorsement or distribution rights. Existing license obligations and the frozen rights-uncertainty record remain applicable; the PO decides publication.
+## Thanks, Mingo
 
-## v0.5.0 Beta release
+Thank you for supporting independent community firmware and permitting redistribution of MeowKit-owned code. Third-party licenses remain applicable. See the [complete formal notices](docs/licenses-credits.md).
 
-PussyKit v0.5.0 Beta is the distribution release. **The compiled firmware identifies as v0.4.69-dev.** No new firmware build or hardware test was performed for this release.
+## Public Roadmap 2027
 
-- [Download firmware, Windows Companion and complete source/materials](https://github.com/PussyKit-ESP32/PussyKit/releases/tag/v0.5.0-beta)
-- [Website and documentation](https://pussykit-esp32.github.io/PussyKit/)
-- [Issues](https://github.com/PussyKit-ESP32/PussyKit/issues) · [Discussions](https://github.com/PussyKit-ESP32/PussyKit/discussions)
-- [Source and component conditions](licenses/DISTRIBUTION-SCOPE.md) · [Recorded MeowKit permission](licenses/MeowKit-permission.txt)
-
-**Browser installer:** First Installation, Update/explicit reinstall, App-only Recovery and Factory Recovery are enabled only on the official HTTPS site. Physical BOOT and explicit confirmation are required; integrity, device, backup and write protections remain. Full-device restoration remains excluded. Do not treat the browser simulation as hardware acceptance.
-
-Original application functionality is unchanged. The license-research phase is closed; the recorded rights uncertainties remain visible and are not represented as a new third-party grant. The Product Owner authorized this publication. Download the complete source, used-framework sources and relink materials together with any firmware binary. Large archives/executables are attached to Releases rather than committed to ordinary Git.
+[Website roadmap](https://pussykit-esp32.github.io/PussyKit/roadmap.html) · [Roadmap discussion](https://github.com/PussyKit-ESP32/PussyKit/discussions/3). Webinstaller V2 is PO accepted; full-device restore remains excluded.

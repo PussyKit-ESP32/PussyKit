@@ -33,97 +33,278 @@
     {
       "id": "getting-started",
       "title": "Getting Started",
-      "file": "getting-started.md"
+      "file": "getting-started.md",
+      "audience": "user"
     },
     {
       "id": "application-guides",
       "title": "Application Guides",
-      "file": "application-guides.md"
+      "file": "application-guides.md",
+      "audience": "user"
     },
     {
       "id": "system-settings",
       "title": "System & Settings",
-      "file": "system-settings.md"
+      "file": "system-settings.md",
+      "audience": "user"
     },
     {
       "id": "developer-center",
       "title": "Developer Center",
-      "file": "developer-center.md"
+      "file": "developer-center.md",
+      "audience": "developer"
     },
     {
       "id": "updates-recovery",
       "title": "Updates & Recovery",
-      "file": "updates-recovery.md"
+      "file": "updates-recovery.md",
+      "audience": "user"
     },
     {
       "id": "compatibility-faq",
       "title": "Compatibility & FAQ",
-      "file": "compatibility-faq.md"
+      "file": "compatibility-faq.md",
+      "audience": "user"
     },
     {
       "id": "licenses-credits",
       "title": "Licenses & Credits",
-      "file": "licenses-credits.md"
+      "file": "licenses-credits.md",
+      "audience": "user"
     },
     {
       "id": "windows-companion",
       "title": "PussyPulse Windows Companion",
-      "file": "windows-companion.md"
+      "file": "windows-companion.md",
+      "audience": "user"
     },
     {
       "id": "changelog",
       "title": "Development Changelog",
-      "file": "changelog.md"
+      "file": "changelog.md",
+      "audience": "user"
     },
     {
       "id": "community-guide",
       "title": "Contribution Guidance",
-      "file": "community-guide.md"
+      "file": "community-guide.md",
+      "audience": "developer"
     },
     {
       "id": "security",
       "title": "Security Policy",
-      "file": "security.md"
+      "file": "security.md",
+      "audience": "developer"
     },
     {
       "id": "pussysense",
       "title": "PussySense",
-      "file": "pussysense.md"
+      "file": "pussysense.md",
+      "audience": "user"
     },
     {
       "id": "pussysnatcher",
       "title": "PussySnatcher",
-      "file": "pussysnatcher.md"
+      "file": "pussysnatcher.md",
+      "audience": "user"
     },
     {
       "id": "pussyink",
       "title": "PussyInk",
-      "file": "pussyink.md"
+      "file": "pussyink.md",
+      "audience": "user"
     },
     {
       "id": "pussypulse",
       "title": "PussyPulse",
-      "file": "pussypulse.md"
+      "file": "pussypulse.md",
+      "audience": "user"
     },
     {
       "id": "pussyfox",
       "title": "PussyFox",
-      "file": "pussyfox.md"
+      "file": "pussyfox.md",
+      "audience": "user"
     },
     {
       "id": "pussywifi",
       "title": "PussyWiFi",
-      "file": "pussywifi.md"
+      "file": "pussywifi.md",
+      "audience": "user"
     },
     {
       "id": "pussyloot",
       "title": "PussyLoot",
-      "file": "pussyloot.md"
+      "file": "pussyloot.md",
+      "audience": "user"
     },
     {
       "id": "capture",
       "title": "Capture",
-      "file": "capture.md"
+      "file": "capture.md",
+      "audience": "user"
+    },
+    {
+      "id": "usb-dev",
+      "title": "USB Dev",
+      "file": "usb-dev.md",
+      "audience": "user"
+    },
+    {
+      "id": "matrix-rain",
+      "title": "Matrix Rain",
+      "file": "matrix-rain.md",
+      "audience": "user"
+    },
+    {
+      "id": "vu-meter",
+      "title": "VU Meter",
+      "file": "vu-meter.md",
+      "audience": "user"
+    },
+    {
+      "id": "air-mouse",
+      "title": "Air Mouse",
+      "file": "air-mouse.md",
+      "audience": "user"
+    },
+    {
+      "id": "ble-spam",
+      "title": "BLE Spam",
+      "file": "ble-spam.md",
+      "audience": "user"
+    },
+    {
+      "id": "bad-usb",
+      "title": "Bad USB",
+      "file": "bad-usb.md",
+      "audience": "user"
+    },
+    {
+      "id": "infrared",
+      "title": "Infrared",
+      "file": "infrared.md",
+      "audience": "user"
+    },
+    {
+      "id": "meowgotchi",
+      "title": "MeowGotchi",
+      "file": "meowgotchi.md",
+      "audience": "user"
+    },
+    {
+      "id": "script-runner",
+      "title": "Script Runner",
+      "file": "script-runner.md",
+      "audience": "user"
+    },
+    {
+      "id": "app-manager",
+      "title": "App manager",
+      "file": "app-manager.md",
+      "audience": "user"
+    },
+    {
+      "id": "wifianalyzer",
+      "title": "WiFi Analyzer",
+      "file": "wifianalyzer.md",
+      "audience": "user"
+    },
+    {
+      "id": "deauthdetect",
+      "title": "Deauth Detect",
+      "file": "deauthdetect.md",
+      "audience": "user"
+    },
+    {
+      "id": "probesniffer",
+      "title": "Probe Sniffer",
+      "file": "probesniffer.md",
+      "audience": "user"
+    },
+    {
+      "id": "rogueradar",
+      "title": "Rogue Radar",
+      "file": "rogueradar.md",
+      "audience": "user"
+    },
+    {
+      "id": "blespamdetect",
+      "title": "BLE Spam Detect",
+      "file": "blespamdetect.md",
+      "audience": "user"
+    },
+    {
+      "id": "trackerdetect",
+      "title": "Tracker Detect",
+      "file": "trackerdetect.md",
+      "audience": "user"
+    },
+    {
+      "id": "meowplayer",
+      "title": "MeowPlayer",
+      "file": "meowplayer.md",
+      "audience": "user"
+    },
+    {
+      "id": "hello-meow",
+      "title": "Hello Meow",
+      "file": "hello-meow.md",
+      "audience": "user"
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "file": "settings.md",
+      "audience": "user"
+    },
+    {
+      "id": "clock",
+      "title": "Clock",
+      "file": "clock.md",
+      "audience": "user"
+    },
+    {
+      "id": "files",
+      "title": "Files",
+      "file": "files.md",
+      "audience": "user"
+    },
+    {
+      "id": "usb-sd",
+      "title": "USB SD",
+      "file": "usb-sd.md",
+      "audience": "user"
+    },
+    {
+      "id": "firmware",
+      "title": "Firmware",
+      "file": "firmware.md",
+      "audience": "user"
+    },
+    {
+      "id": "backup",
+      "title": "Backup / Restore",
+      "file": "backup.md",
+      "audience": "user"
+    },
+    {
+      "id": "screen-lock",
+      "title": "Screen lock",
+      "file": "screen-lock.md",
+      "audience": "user"
+    },
+    {
+      "id": "xp",
+      "title": "XP",
+      "file": "xp.md",
+      "audience": "user"
+    },
+    {
+      "id": "about",
+      "title": "About & The Story",
+      "file": "about.md",
+      "audience": "user"
     }
   ]
 }

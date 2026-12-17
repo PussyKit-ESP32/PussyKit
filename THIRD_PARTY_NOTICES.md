@@ -1,3 +1,7 @@
+# Website V1.1 local review scope
+
+This folder is a local website candidate, not a firmware/source release bundle. Current firmware, complete corresponding source and relink materials remain in the official v0.5.0 Beta GitHub Release. Existing formal notices below are retained; statements about earlier preparation holds are historical. The 18 unchanged host renders in this candidate are for local review only, not public clearance.
+
 # Notices and provenance
 
 - MeowKit-S3 base: mingolucky. Inherited FeralCat: FeralDevs and contributors. The Product Owner reports written permission from Mingo. Written permission is recorded in licenses/MeowKit-permission.txt, limited to MeowKit-owned code. Independent contributors and third-party assets retain their own conditions.

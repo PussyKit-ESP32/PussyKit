@@ -2,141 +2,141 @@
   "home": {
     "src": null,
     "kind": "host",
-    "caption": "Home interface \u00b7 historical host render",
+    "caption": "Home interface · historical host render",
     "publicApproved": false,
-    "alt": "Home interface \u00b7 historical host render"
+    "alt": "Home interface · historical host render"
   },
   "clusters": {
     "src": null,
     "kind": "host",
-    "caption": "Seven clusters \u00b7 historical host render",
+    "caption": "Seven clusters · historical host render",
     "publicApproved": false,
-    "alt": "Seven clusters \u00b7 historical host render"
+    "alt": "Seven clusters · historical host render"
   },
   "settings": {
     "src": null,
     "kind": "host",
-    "caption": "Settings \u00b7 historical host render",
+    "caption": "Settings · historical host render",
     "publicApproved": false,
-    "alt": "Settings \u00b7 historical host render"
+    "alt": "Settings · historical host render"
   },
   "sense": {
     "src": null,
     "kind": "host",
-    "caption": "Live observations \u00b7 historical host render",
+    "caption": "Live observations · historical host render",
     "publicApproved": false,
-    "alt": "Live observations \u00b7 historical host render"
+    "alt": "Live observations · historical host render"
   },
   "sense-evidence": {
     "src": null,
     "kind": "host",
-    "caption": "Evidence detail \u00b7 historical host render",
+    "caption": "Evidence detail · historical host render",
     "publicApproved": false,
-    "alt": "Evidence detail \u00b7 historical host render"
+    "alt": "Evidence detail · historical host render"
   },
   "snatcher": {
     "src": null,
     "kind": "hardware",
-    "caption": "PussySnatcher opened \u00b7 actual v0.4.52 USB screen capture",
+    "caption": "PussySnatcher opened · actual v0.4.52 USB screen capture",
     "publicApproved": false,
-    "alt": "PussySnatcher opened \u00b7 actual v0.4.52 USB screen capture"
+    "alt": "PussySnatcher opened · actual v0.4.52 USB screen capture"
   },
   "ink": {
     "src": null,
     "kind": "host",
-    "caption": "Earlier PussyInk interface \u00b7 historical host render, before native IPP support",
+    "caption": "Earlier PussyInk interface · historical host render, before native IPP support",
     "publicApproved": false,
-    "alt": "Earlier PussyInk interface \u00b7 historical host render, before native IPP support"
+    "alt": "Earlier PussyInk interface · historical host render, before native IPP support"
   },
   "ink-preview": {
     "src": null,
     "kind": "host",
-    "caption": "TXT preview \u00b7 historical host render",
+    "caption": "TXT preview · historical host render",
     "publicApproved": false,
-    "alt": "TXT preview \u00b7 historical host render"
+    "alt": "TXT preview · historical host render"
   },
   "pulse": {
     "src": null,
     "kind": "host",
-    "caption": "PussyPulse dashboard \u00b7 historical host render",
+    "caption": "PussyPulse dashboard · historical host render",
     "publicApproved": false,
-    "alt": "PussyPulse dashboard \u00b7 historical host render"
+    "alt": "PussyPulse dashboard · historical host render"
   },
   "pulse-menu": {
     "src": null,
     "kind": "hardware",
-    "caption": "PussyPulse navigation \u00b7 actual v0.4.52 USB screen capture",
+    "caption": "PussyPulse navigation · actual v0.4.52 USB screen capture",
     "publicApproved": false,
-    "alt": "PussyPulse navigation \u00b7 actual v0.4.52 USB screen capture"
+    "alt": "PussyPulse navigation · actual v0.4.52 USB screen capture"
   },
   "fox": {
     "src": null,
     "kind": "host",
-    "caption": "Signal tracking \u00b7 historical host render",
+    "caption": "Signal tracking · historical host render",
     "publicApproved": false,
-    "alt": "Signal tracking \u00b7 historical host render"
+    "alt": "Signal tracking · historical host render"
   },
   "fox-unknown": {
     "src": null,
     "kind": "host",
-    "caption": "Unknown signal state \u00b7 historical host render",
+    "caption": "Unknown signal state · historical host render",
     "publicApproved": false,
-    "alt": "Unknown signal state \u00b7 historical host render"
+    "alt": "Unknown signal state · historical host render"
   },
   "wifi": {
     "src": null,
     "kind": "host",
-    "caption": "AP details \u00b7 historical host render",
+    "caption": "AP details · historical host render",
     "publicApproved": false,
-    "alt": "AP details \u00b7 historical host render"
+    "alt": "AP details · historical host render"
   },
   "wifi-channels": {
     "src": null,
     "kind": "host",
-    "caption": "Channel observations \u00b7 historical host render",
+    "caption": "Channel observations · historical host render",
     "publicApproved": false,
-    "alt": "Channel observations \u00b7 historical host render"
+    "alt": "Channel observations · historical host render"
   },
   "loot": {
     "src": null,
     "kind": "host",
-    "caption": "Saved sessions \u00b7 historical host render",
+    "caption": "Saved sessions · historical host render",
     "publicApproved": false,
-    "alt": "Saved sessions \u00b7 historical host render"
+    "alt": "Saved sessions · historical host render"
   },
   "loot-detail": {
     "src": null,
     "kind": "host",
-    "caption": "Stored alarm evidence \u00b7 historical host render",
+    "caption": "Stored alarm evidence · historical host render",
     "publicApproved": false,
-    "alt": "Stored alarm evidence \u00b7 historical host render"
+    "alt": "Stored alarm evidence · historical host render"
   },
   "capture": {
     "src": null,
     "kind": "host",
-    "caption": "Capture session \u00b7 historical host render",
+    "caption": "Capture session · historical host render",
     "publicApproved": false,
-    "alt": "Capture session \u00b7 historical host render"
+    "alt": "Capture session · historical host render"
   },
   "usb": {
     "src": null,
     "kind": "host",
-    "caption": "USB Dev session \u00b7 historical host render",
+    "caption": "USB Dev session · historical host render",
     "publicApproved": false,
-    "alt": "USB Dev session \u00b7 historical host render"
+    "alt": "USB Dev session · historical host render"
   },
   "clock": {
     "src": null,
     "kind": "host",
-    "caption": "Clock \u00b7 historical host render",
+    "caption": "Clock · historical host render",
     "publicApproved": false,
-    "alt": "Clock \u00b7 historical host render"
+    "alt": "Clock · historical host render"
   },
   "files": {
     "src": null,
     "kind": "host",
-    "caption": "SD browser \u00b7 historical host render",
+    "caption": "SD browser · historical host render",
     "publicApproved": false,
-    "alt": "SD browser \u00b7 historical host render"
+    "alt": "SD browser · historical host render"
   }
 }

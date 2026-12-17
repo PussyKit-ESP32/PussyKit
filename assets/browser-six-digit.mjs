@@ -1,7 +1,7 @@
 /* Six-digit short authentication string, NOT a six-digit cryptographic key. */
-import {BrowserAuthorization,sign,verify,message} from './browser-authentication.mjs';
-import {decodeReply} from './bootloader-entry.mjs';
-import {requireThat,sha256} from './updater-core.mjs';
+import {BrowserAuthorization,sign,verify,message} from './browser-authentication.mjs?v=w11-i2-20261217';
+import {decodeReply} from './bootloader-entry.mjs?v=w11-i2-20261217';
+import {requireThat,sha256} from './updater-core.mjs?v=w11-i2-20261217';
 const enc=new TextEncoder(),hex=b=>[...b].map(x=>x.toString(16).padStart(2,'0')).join('');
 const field=s=>`${s.length}:${s}`;
 export const baseContext=(caps,pkg)=>'PKB2'+[caps.device,caps.boot_id,'download-once',pkg.pin,pkg.manifest.image.sha256].map(field).join('');

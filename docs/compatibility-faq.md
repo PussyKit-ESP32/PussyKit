@@ -1,17 +1,37 @@
 # Compatibility & FAQ
+
 ## Which hardware?
-MeowKit ESP32-S3 N16R8. Other boards and wiring are unverified.
-## Is .65 a public release?
-No. It is an unflashed software candidate in the recorded delivery; hardware acceptance is deferred. This is a local design review.
-## Can this page install firmware?
-No. No connection, verification or installation is performed.
-## Every printer?
-No. A Canon TS5050 native SD-TXT/IPP/PWG print was physically confirmed and PO-accepted on .64. Other printers/formats and .65 require their own evidence. USB continuity and final native IPP-job observability remain open.
-## Exact distance from PussyFox?
-No: measured RSSI, freshness and trends, not distance/direction.
-## Missing PussyPulse sensors?
-N/A. Missing USB acknowledgement is not proof of delivery or non-delivery.
-## All screenshots real hardware?
-No. Every image is labeled. Host renders and older hardware captures are not .65 acceptance. Images remain internal review material.
-## Public downloads/community?
-Not yet. No repository URL, support account or community statistics are invented.
+
+MeowKit ESP32-S3 N16R8 with the approved partition layout. Other boards, flash sizes and wiring are not automatically compatible.
+
+## Why does my device show v0.4.69-dev?
+
+v0.5.0 Beta is the public release bundle; v0.4.69-dev is the actual unchanged firmware inside it.
+
+## Is the browserinstaller available?
+
+Yes, on the official HTTPS website. It offers guarded First Installation, Update and approved Recovery routes with physical confirmation and compatibility checks. Full-device restore is excluded. This local website review does not itself perform or prove an installation.
+
+## Does every app have current hardware acceptance?
+
+No. Each [application guide](application-guides.md) separates implemented behavior, historical evidence and remaining limits. Software tests and host renders are not hardware acceptance.
+
+## Does PussyInk work with every printer?
+
+No. Canon TS5050 SD-TXT/IPP/PWG Raster output was physically confirmed on v0.4.64-dev. Other printers and the bundled runtime need scenario-specific evidence. An open port does not prove document-format support. USB continuity and final IPP-job observability remain open.
+
+## Does PussyFox measure distance or direction?
+
+No. It displays measured RSSI, freshness and trends, affected by walls, interference and orientation.
+
+## Why is a PussyPulse sensor N/A?
+
+Windows may not provide that sensor, or permissions/hardware may not expose it. Missing acknowledgements are not proof of receipt or non-receipt.
+
+## Are screenshots real hardware?
+
+Each image has a provenance label. Existing host renders are shown for local design review, not current hardware evidence. No substitute UI images are generated when a capture is missing.
+
+## Where do I ask for help?
+
+Use the [official MeowKit Discord](https://discord.com/invite/jSKvJXFmMM) and [PussyKit Discussions](https://github.com/PussyKit-ESP32/PussyKit/discussions). Bugs and feature requests belong in Issues. Read the [security policy](security.md) before reporting sensitive findings.

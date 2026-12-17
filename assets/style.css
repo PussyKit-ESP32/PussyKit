@@ -10,3 +10,41 @@
 
 /* Guided installer: hide inactive controls without overriding Cherry Bite buttons. */
 #bootloader-controls [hidden]{display:none!important}
+
+/* Website V1.1 — local review; installer presentation remains unchanged. */
+body:not([data-page="install"]) .hero h1{font-size:clamp(2.4rem,5.3vw,4.8rem);line-height:1.08;overflow-wrap:normal}
+body:not([data-page="install"]) .card-screen{margin:1rem 0;border-radius:10px;overflow:hidden;background:#1B101A}
+body:not([data-page="install"]) .card-screen img{width:100%;height:auto;display:block;object-fit:contain;image-rendering:auto}
+body:not([data-page="install"]) .card-screen span{display:block;color:#CDBCC7;font-size:.7rem;padding:.5rem .75rem}
+body:not([data-page="install"]) .guide-layout{display:grid;grid-template-columns:minmax(210px,1fr) minmax(0,2.4fr);gap:2rem;align-items:start}
+body:not([data-page="install"]) .guide-aside{position:sticky;top:6rem}
+body:not([data-page="install"]) .doc{overflow-wrap:anywhere;min-width:0;line-height:1.8}
+body:not([data-page="install"]) .doc h2{margin-top:2.5rem;font-size:clamp(1.4rem,3vw,2rem);line-height:1.25}
+body:not([data-page="install"]) .doc h3{margin-top:2rem}
+body:not([data-page="install"]) .doc li{margin:.65rem 0}
+body:not([data-page="install"]) .doc img{max-width:100%;height:auto}
+body:not([data-page="install"]) .about-story{max-width:850px;margin-inline:auto}
+body:not([data-page="install"]) .docs-nav{max-height:75vh;overflow-y:auto}
+body:not([data-page="install"]) .docs-nav h2{font-size:1rem;margin:1.2rem 0 .5rem}
+body:not([data-page="install"]) .detail-intro.text-only{grid-template-columns:1fr;max-width:850px}
+body:not([data-page="install"]) .release-card h2{font-size:1.5rem;line-height:1.3}
+body:not([data-page="install"]) summary{cursor:pointer;padding:1rem 0;color:#FF887D}
+body:not([data-page="install"]) .button{white-space:normal;text-align:center;min-height:44px}
+body:not([data-page="install"]) .nav a{white-space:nowrap}
+body:not([data-page="install"]) .hash{overflow-wrap:anywhere;word-break:break-all}
+body:not([data-page="install"]) .panel,body:not([data-page="install"]) .app-card{min-width:0}
+@media(max-width:1000px){body:not([data-page="install"]) .header-inner{flex-wrap:wrap}body:not([data-page="install"]) .nav{gap:.15rem}body:not([data-page="install"]) .nav a{padding:.65rem}}
+@media(max-width:700px){
+body:not([data-page="install"]) .guide-layout{grid-template-columns:1fr}
+body:not([data-page="install"]) .guide-aside{position:static}
+body:not([data-page="install"]) .hero h1{font-size:clamp(2.2rem,10vw,3.8rem)}
+body:not([data-page="install"]) .hero-art{min-height:300px}
+body:not([data-page="install"]) .docs-nav{max-height:260px;position:static}
+body:not([data-page="install"]) .actions .button{width:100%}
+body:not([data-page="install"]) .shot-grid{grid-template-columns:1fr}
+body:not([data-page="install"]) .shot img{width:100%;height:auto}
+body:not([data-page="install"]) .spec-row{grid-template-columns:1fr}
+body:not([data-page="install"]) .spec{border-right:0;border-bottom:1px solid #30202C}
+body:not([data-page="install"]) .page-head h1{font-size:clamp(2rem,10vw,3.6rem)}
+body:not([data-page="install"]) .footer-links{flex-wrap:wrap}
+}

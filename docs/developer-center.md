@@ -11,4 +11,4 @@ Use the existing controller and documented HELLO/CAPS handshake. A COM number is
 ## Observation and limits
 Supported routes expose runtime/app state, screenshots, logs and export. Use only currently documented commands. This website sends none.
 PussyInk input is policy-restricted. Observation does not override that restriction. USB Dev does not authorize flash, erase, reset, arbitrary shell access or external network actions.
-Historical .52 control evidence does not establish complete .65 acceptance. Logs/captures may contain private lab identifiers and are not public assets.
+Historical v0.4.52 control evidence does not establish complete v0.4.69 acceptance. Logs/captures may contain private lab identifiers and are not public assets.

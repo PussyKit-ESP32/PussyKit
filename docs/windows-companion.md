@@ -1,7 +1,7 @@
 # PussyPulse Windows Companion
-Prepared version: **1.0.1-dev**, standalone Windows x64. Public downloading is held.
-## Intended installation
-- Obtain a future approved package; verify its published checksum.
+Prepared version: **1.0.1-dev**, standalone Windows x64. [Download the Windows Companion ZIP](https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.0-beta/PussyPulse-Windows-1.0.1-dev.zip).
+## Installation
+- Download the released package and verify its published checksum.
 - Extract to a stable location and double-click PussyPulse.exe.
 - Connect a compatible MeowKit/data cable. Detection and reconnect use protocol/capability support, not a hard firmware-version allowlist.
 - No separate Python installation or version-bound startup script is required by the product.

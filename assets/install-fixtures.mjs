@@ -1,7 +1,7 @@
 /* Synthetic fixtures only. Not installable firmware or personal flash dumps. */
-import {makeFixture,SimulatedAdapter} from './updater-fixtures.mjs';
-import {InstallFlow} from './install-core.mjs?phase=4cd';
-import {sha256,FLASH_SIZE,APP_OFFSET} from './updater-core.mjs?phase=4cd';
+import {makeFixture,SimulatedAdapter} from './updater-fixtures.mjs?v=w11-i2-20261217';
+import {InstallFlow} from './install-core.mjs?v=w11-i2-20261217';
+import {sha256,FLASH_SIZE,APP_OFFSET} from './updater-core.mjs?v=w11-i2-20261217';
 export async function makeInstallFixture(mode='factory-first'){
  const old=await makeFixture(true),boot=new Uint8Array(64).fill(0x33);boot[0]=0xe9;boot[1]=1;boot[12]=9;boot[13]=0;old.prefix.set(boot);const layout={bootloaderBytes:boot.length,bootloaderSha256:await sha256(boot),partitionSha256:await sha256(old.prefix.slice(0x8000,0x8c00))};old.manifest.layout=layout;
  const image=old.image.slice();image[30]^=1;const app={role:'app',offset:APP_OFFSET,bytes:image.length,sha256:await sha256(image)};

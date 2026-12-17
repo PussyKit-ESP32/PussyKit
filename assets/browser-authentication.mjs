@@ -1,7 +1,9 @@
+import {installerSite} from './v2-site-policy.mjs?v=w11-i2-20261217';
+import {PUBLIC_RELEASE} from './public-release-policy.mjs?v=w11-i2-20261217';
 /* Temporary device-displayed key only. No pairing, DPAPI, key storage or firmware write. */
-import {requireThat,sha256,mac,UpdateError} from './updater-core.mjs';
-import {decodeReply,BootloaderFlow} from './bootloader-entry.mjs';
-import {loopback,recordBrowserEntry} from './update-authorization.mjs';
+import {requireThat,sha256,mac,UpdateError} from './updater-core.mjs?v=w11-i2-20261217';
+import {decodeReply,BootloaderFlow} from './bootloader-entry.mjs?v=w11-i2-20261217';
+import {loopback,recordBrowserEntry} from './update-authorization.mjs?v=w11-i2-20261217';
 const enc=new TextEncoder(),hex=b=>[...b].map(x=>x.toString(16).padStart(2,'0')).join('');
 const field=s=>`${s.length}:${s}`;
 export const transcript=(caps,client,server,manifest,image)=>'PKB1'+[caps.device,caps.boot_id,client,server,'download-once',manifest,image].map(field).join('');
@@ -10,6 +12,7 @@ export async function temporaryKey(code){requireThat(/^[a-f0-9]{32}$/i.test(code
 export async function sign(key,text){return hex(new Uint8Array(await crypto.subtle.sign('HMAC',key,enc.encode(text))));}
 export async function verify(key,text,tag){if(!/^[a-f0-9]{64}$/.test(tag))return false;return crypto.subtle.verify('HMAC',key,Uint8Array.from(tag.match(/../g),x=>parseInt(x,16)),enc.encode(text));}
 const approvals=new WeakMap();
+const issuedPublicEntries=new WeakSet();
 export async function loadEntryApproval(raw,ref,caps,pkg){
  requireThat(ref?.approved===true&&raw.length<=4096&&await sha256(raw)===ref.sha256,'BROWSER_ENTRY_NOT_APPROVED');const p=JSON.parse(new TextDecoder().decode(raw));
  requireThat(p.schema===1&&p.id===ref.id&&p.enabled===true&&p.purpose==='browser-entry-test'&&p.maximumCommits===1&&p.firmwareWrite===false,'BROWSER_ENTRY_SCOPE');
@@ -18,7 +21,8 @@ export async function loadEntryApproval(raw,ref,caps,pkg){
  requireThat(p.device===mac(caps.device)&&p.version===caps.firmware&&p.version===pkg.manifest.version&&p.manifestSha256===pkg.pin&&p.imageSha256===pkg.manifest.image.sha256,'BROWSER_ENTRY_BINDING');
  const grant=Object.freeze({id:p.id});approvals.set(grant,{p,used:false});return grant;
 }
-function consume(grant,caps,pkg){const s=approvals.get(grant);requireThat(s&&!s.used,'BROWSER_ENTRY_NOT_APPROVED');requireThat(Date.now()>=s.p.notBefore&&Date.now()<s.p.expiresAt&&s.p.origin===location.origin,'BROWSER_ENTRY_EXPIRED');requireThat(s.p.device===mac(caps.device)&&s.p.version===caps.firmware&&s.p.manifestSha256===pkg.pin&&s.p.imageSha256===pkg.manifest.image.sha256,'BROWSER_ENTRY_BINDING');s.used=true;}
+function consume(grant,caps,pkg){const s=approvals.get(grant);requireThat(s&&!s.used,'BROWSER_ENTRY_NOT_APPROVED');requireThat(Date.now()>=s.p.notBefore&&Date.now()<s.p.expiresAt&&s.p.origin===location.origin,'BROWSER_ENTRY_EXPIRED');if(s.public){requireThat(installerSite()&&caps.boot_id===s.p.bootId,'BROWSER_ENTRY_BINDING');requireThat(pkg.pin===PUBLIC_RELEASE.updatePin&&pkg.manifest.image.sha256===PUBLIC_RELEASE.imageSha256,'PUBLIC_RELEASE_BINDING');}requireThat(s.p.device===mac(caps.device)&&s.p.version===caps.firmware&&s.p.manifestSha256===pkg.pin&&s.p.imageSha256===pkg.manifest.image.sha256,'BROWSER_ENTRY_BINDING');s.used=true;}
+export function authorizePublicBrowserEntry(auth,pkg,{confirmed=false}={}){requireThat(installerSite(),'BROWSER_ENTRY_ORIGIN');requireThat(auth&&!issuedPublicEntries.has(auth),'BROWSER_ENTRY_ALREADY_ISSUED');requireThat(confirmed===true&&auth?.verified===true&&!auth.closed,'REBOOT_CONFIRMATION_REQUIRED');const c=auth.caps;requireThat(c?.protocol===2&&c.control_enabled===true&&c.usb_download_entry===1&&c.browser_sas_auth===1&&/^[a-f0-9]{12}$/.test(mac(c.device))&&/^[a-f0-9]{32}$/.test(c.boot_id),'SIX_DIGIT_FIRMWARE_REQUIRED');requireThat(pkg.pin===PUBLIC_RELEASE.updatePin&&pkg.manifest.version===PUBLIC_RELEASE.version&&pkg.manifest.image.sha256===PUBLIC_RELEASE.imageSha256&&PUBLIC_RELEASE.sources.some(s=>s.version===c.firmware)&&auth.binding?.pin===pkg.pin&&auth.binding.image===pkg.manifest.image.sha256,'PUBLIC_RELEASE_BINDING');const now=Date.now(),p={id:'pussykit-entry-'+crypto.randomUUID(),origin:location.origin,device:mac(c.device),bootId:c.boot_id,version:c.firmware,manifestSha256:pkg.pin,imageSha256:pkg.manifest.image.sha256,notBefore:now,expiresAt:now+60000};const grant=Object.freeze({id:p.id});issuedPublicEntries.add(auth);approvals.set(grant,{p,used:false,public:true});return grant;}
 export class BrowserAuthorization {
  constructor(runtime){this.runtime=runtime;this.key=null;this.seq=0;this.context='';this.caps=null;this.binding=null;this.closed=false;}
  async authenticate(code,pkg){

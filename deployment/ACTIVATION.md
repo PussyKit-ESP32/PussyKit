@@ -1,4 +1,2 @@
-# Deployment
-
-Official repository: https://github.com/PussyKit-ESP32/PussyKit
-GitHub Pages is served from main / with .nojekyll. No firmware compilation or runtime test is part of deployment. Browser writes remain blocked by existing localhost-only authorization; no safety guard is changed. Full-device recovery is excluded.
+# Pages deployment
+PO-approved Website V1.1 and Webinstaller V2. GitHub Actions packages only website assets, data, documentation, licenses and HTML. Existing v0.4.69-dev release images are downloaded and checked against pinned component hashes; firmware is never built or modified. BIN files stay outside Git. Full-device recovery is excluded. No private development evidence is included.

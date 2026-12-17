@@ -1,5 +1,5 @@
 /* Private full-flash backups stay in a user-selected local folder, never uploaded. */
-import {requireThat,sha256,FLASH_SIZE,mac} from './updater-core.mjs';
+import {requireThat,sha256,FLASH_SIZE,mac} from './updater-core.mjs?v=w11-i2-20261217';
 const receipts=new WeakMap();
 export async function selectBackupDirectory(){requireThat(globalThis.showDirectoryPicker,'VERIFIED_LOCAL_BACKUP_STORAGE_REQUIRED');return showDirectoryPicker({id:'pussykit-recovery',mode:'readwrite'});}
 export async function captureAndSaveBackups(io,directory,device,{check=()=>{},onEvent=()=>{}}={}){

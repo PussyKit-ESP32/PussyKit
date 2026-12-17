@@ -1,6 +1,6 @@
 /* Existing PKDEV2 authentication. Never pairs, rotates keys or writes firmware. */
-import {requireThat,UpdateError,mac,verifyHardware} from './updater-core.mjs';
-import {SerialAdapter} from './updater-serial.mjs';
+import {requireThat,UpdateError,mac,verifyHardware} from './updater-core.mjs?v=w11-i2-20261217';
+import {SerialAdapter} from './updater-serial.mjs?v=w11-i2-20261217';
 export const PHYSICAL_ENTRY_ALLOWED=false;
 export function decodeReply(reply){requireThat(typeof reply==='string'&&reply.startsWith('JSON2 '),'RUNTIME_PROTOCOL');try{return JSON.parse(atob(reply.slice(6)));}catch{throw new UpdateError('RUNTIME_JSON');}}
 export function importSessionKey(raw,device){let value;try{value=JSON.parse(raw);}catch{throw new UpdateError('TRUST_FILE_JSON');}requireThat(value&&typeof value==='object','TRUST_FILE_JSON');requireThat(!value.encrypted_key,'DPAPI_STORE_NOT_BROWSER_READABLE');requireThat(mac(value.device||value.serial)===mac(device)&&/^[a-f0-9]{64}$/i.test(value.key),'TRUST_DEVICE_KEY');return Uint8Array.from(value.key.match(/../g),x=>parseInt(x,16));}
