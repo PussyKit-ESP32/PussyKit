@@ -1,0 +1,6 @@
+2da382bb2de6069e2c5f48a8bc8e9d5fc2d2d35bdd1d674de42d74c6a66f2c02  bootloader.bin
+a2a9857f292460257b0ad03b30291e797b7de9dec3c029f56343df2e44fe9a6e  otadata-app1.bin
+183185576d32d19053c27c52ecad326f7a9358e43a6cf4c0f3d7447f81d7db2a  partitions.bin
+85291241222668b6db83d5a93df5eb45dde6a0370ebc6c0794d521926bd85d5b  pussykit-v0.4.74-dev-app.bin
+9facd96d623b25f01aee765436fb18a22d805ea32ad31bfa76c5390cde8d22fa  PussyKit-v0.4.74-dev-source.zip
+63c83326e030d0c187a1bf49ab63d44148fabceb9ae78af6a2aa441245a69b8b  PussyKit-v0.4.74-relink-materials.zip

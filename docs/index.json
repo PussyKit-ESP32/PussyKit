@@ -305,6 +305,12 @@
       "title": "About & The Story",
       "file": "about.md",
       "audience": "user"
+    },
+    {
+      "id": "pussypot",
+      "title": "PussyPot",
+      "file": "pussypot.md",
+      "audience": "user"
     }
   ]
 }

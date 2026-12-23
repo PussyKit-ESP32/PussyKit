@@ -30,6 +30,7 @@
 #include "recon/recon_app.h"
 #include "snatcher/snatcher_app.h"
 #include "ink/ink_app.h"
+#include "pussypot/pot_app.h"
 #include "app_lua/app_lua.h"    /* SD-installed Lua apps */
 
 #include <mooncake.h>
@@ -78,6 +79,7 @@ inline MOONCAKE::APPS::AppLua* registerAllApps(mooncake::Mooncake& mc, DEVICES* 
     mc.installApp(std::make_unique<MOONCAKE::APPS::ReconApp>(dev,MOONCAKE::APPS::ReconMode::Capture,"Capture"));
     mc.installApp(std::make_unique<MOONCAKE::APPS::SnatcherApp>(dev));
     mc.installApp(std::make_unique<MOONCAKE::APPS::InkApp>(dev));
+    mc.installApp(std::make_unique<MOONCAKE::APPS::PotApp>(dev));
         return nullptr;
     }
     auto luaHost = std::make_unique<MOONCAKE::APPS::AppLua>(dev);
@@ -91,6 +93,7 @@ inline MOONCAKE::APPS::AppLua* registerAllApps(mooncake::Mooncake& mc, DEVICES* 
     mc.installApp(std::make_unique<MOONCAKE::APPS::ReconApp>(dev,MOONCAKE::APPS::ReconMode::Capture,"Capture"));
     mc.installApp(std::make_unique<MOONCAKE::APPS::SnatcherApp>(dev));
     mc.installApp(std::make_unique<MOONCAKE::APPS::InkApp>(dev));
+    mc.installApp(std::make_unique<MOONCAKE::APPS::PotApp>(dev));
     return luaHostPtr;
 }
 

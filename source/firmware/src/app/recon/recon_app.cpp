@@ -1,3 +1,6 @@
+#ifndef PUSSYRECON_HOST_TEST
+#include "../../system/pussypot/pot_runtime.h"
+#endif
 #include "recon_app.h"
 #include "../../system/recon/recon_contracts.h"
 #include "../../system/recon/session_writer.h"
@@ -29,6 +32,11 @@ size_t readAlarmFile(void*ctx,uint8_t*p,size_t n){return static_cast<File*>(ctx)
 }
 namespace MOONCAKE::APPS {
 struct ReconApp::State {
+#ifndef PUSSYRECON_HOST_TEST
+ bool potView=false,potDetail=false;std::string potText;std::vector<std::string> potRuns;
+ void refreshPot(){potText=PussyPot::savedRuns();potRuns.clear();size_t pos=0;while(pos<potText.size()&&potRuns.size()<32){auto end=potText.find('\n',pos);if(end==std::string::npos)end=potText.size();auto name=potText.substr(pos,end-pos);auto slash=name.find_last_of('/');if(slash!=std::string::npos)name=name.substr(slash+1);if(name.size()>=14&&PussyPot::safeRun(name.substr(0,8)))potRuns.push_back(name.substr(0,8));pos=end+1;}}
+
+#endif
  uint32_t foxReturnId=0;unsigned foxListPage=0;bool restoreFoxFocus=false;
  WifiInspectorCache*wifiCache=nullptr;bool wifiMenu=true,restoreWifiFocus=false;unsigned wifiSection=0,wifiListPage=0;uint32_t wifiReturnId=0;
  Model*model=nullptr;Coordinator*scanner=nullptr;CardBackend backend;SessionWriter writer{backend};
@@ -72,6 +80,18 @@ bool ReconApp::alarmWindow(unsigned index){
  return true;
 }
 void ReconApp::action(UiEvent e){if(!state||e.action==UiAction::None)return;
+#ifndef PUSSYRECON_HOST_TEST
+ if(mode==ReconMode::Loot&&state->potView){
+  if(e.action==UiAction::Back||e.action==UiAction::Primary){if(state->potDetail){state->potDetail=false;state->refreshPot();}else state->potView=false;state->page=0;}
+  else if(e.action==UiAction::Next){if(state->potDetail?(state->page+1)*420<state->potText.size():(state->page+1)*3<state->potRuns.size())++state->page;}
+  else if(e.action==UiAction::Previous){if(state->page)--state->page;}
+  else if(e.action==UiAction::Select&&!state->potDetail){char id[12];snprintf(id,sizeof(id),"%08lx",(unsigned long)e.id);bool valid=false;for(const auto&run:state->potRuns)if(run==id)valid=true;if(valid){state->potText=PussyPot::savedPreview(id);state->potDetail=true;state->page=0;}}
+
+  rendered=0;return;
+ }
+ if(mode==ReconMode::Loot&&e.action==UiAction::Primary&&!state->selected&&!state->alarmView&&!state->retentionView&&unsigned(state->sessionFilter)+1==unsigned(SessionFilter::Count)){state->potView=true;state->potDetail=false;state->refreshPot();state->page=0;rendered=0;return;}
+#endif
+
  if(mode==ReconMode::Loot&&state->retentionView){
   if(e.action==UiAction::Primary||e.action==UiAction::Back)state->retentionView=false;
   else if(e.action==UiAction::Select){
@@ -99,7 +119,11 @@ else for(unsigned i=0;i<state->sessionCount;++i)if(sessionId(state->sessions[i])
  else if(e.action==UiAction::Primary){if(mode==ReconMode::Loot){if(state->alarmDetail){state->alarmDetail=0;state->page=state->alarmPage;}else if(state->alarmView){state->alarmView=false;state->page=0;}else if(state->selected){unsigned index=state->selected-1;if(state->supported[index]&&state->metadata[index].alarm)alarmWindow(0);else browse();}else{state->sessionFilter=SessionFilter((unsigned(state->sessionFilter)+1)%unsigned(SessionFilter::Count));state->page=0;state->notice[0]=0;}}else if(mode==ReconMode::Capture){if(state->writer.active()){state->scanner->pause();finish();state->scanner->stop();}else if(record(true)&&!state->scanner->start()){finish();message(state->scanner->error());}}
  else if(mode==ReconMode::Wifi&&(state->tools||state->selected)){if(state->writer.active())finish();else if(!state->scanner->running())message("Start Scan before recording summaries.");else record(false);}else scan();}
  rendered=0;}
-void ReconApp::render(){if(!state)return;if(mode==ReconMode::Fox&&fox){renderFox();return;}UiPage p;snprintf(p.title,sizeof(p.title),"%s",name);p.paging=(mode==ReconMode::Wifi||!state->selected||state->alarmView)&&mode!=ReconMode::Capture;strcpy(p.primary,mode==ReconMode::Loot?(state->alarmView?"Details":!state->selected?"Filter":state->supported[state->selected-1]&&state->metadata[state->selected-1].alarm?"Alarms":"Refresh"):mode==ReconMode::Capture?(state->writer.active()?"Stop raw":"Start raw"):state->scanner&&state->scanner->running()?"Pause":"Scan");
+void ReconApp::render(){if(!state)return;
+#ifndef PUSSYRECON_HOST_TEST
+ if(mode==ReconMode::Loot&&state->potView){UiPage p;strcpy(p.title,"PussyPot History");strcpy(p.primary,"Recon");strcpy(p.status,"Closed runs / CRC checked on open; USB export");for(unsigned i=0;i<3;++i){if(state->potDetail){auto at=size_t(state->page)*420+i*140;auto text=at<state->potText.size()?state->potText.substr(at,140):std::string();snprintf(p.rows[i].text,sizeof(p.rows[i].text),"%s",text.c_str());}else{unsigned at=state->page*3+i;if(at<state->potRuns.size()){snprintf(p.rows[i].text,sizeof(p.rows[i].text),"PussyPot run %s\nClosed observation; open details",state->potRuns[at].c_str());p.rows[i].id=strtoul(state->potRuns[at].c_str(),nullptr,16);}else if(!i&&state->potRuns.empty())snprintf(p.rows[i].text,sizeof(p.rows[i].text),"%s",state->potText.c_str());}}ui.render(p);rendered=millis();return;}
+#endif
+if(mode==ReconMode::Fox&&fox){renderFox();return;}UiPage p;snprintf(p.title,sizeof(p.title),"%s",name);p.paging=(mode==ReconMode::Wifi||!state->selected||state->alarmView)&&mode!=ReconMode::Capture;strcpy(p.primary,mode==ReconMode::Loot?(state->alarmView?"Details":!state->selected?"Filter":state->supported[state->selected-1]&&state->metadata[state->selected-1].alarm?"Alarms":"Refresh"):mode==ReconMode::Capture?(state->writer.active()?"Stop raw":"Start raw"):state->scanner&&state->scanner->running()?"Pause":"Scan");
  if(mode==ReconMode::Loot&&state->retentionView){
   strcpy(p.title,"Retention");p.paging=false;strcpy(p.primary,"Done");
   strcpy(p.status,"Until restart; Applies to new recordings");

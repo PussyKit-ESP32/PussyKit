@@ -2,11 +2,11 @@
 
 **Your MeowKit. New possibilities.** Independent, AI-assisted community firmware for MeowKit ESP32-S3. Cherry Bite. Stay curious.
 
-Public release **v0.5.0 Beta** bundles existing firmware **v0.4.69-dev**. Application acceptance is scenario-specific; beta does not mean every feature is hardware-proven.
+Public release **v0.5.1 Beta** bundles existing firmware **v0.4.74-dev**. Application acceptance is scenario-specific; beta does not mean every feature is hardware-proven.
 
 - [Website](https://pussykit-esp32.github.io/PussyKit/) · [Install](https://pussykit-esp32.github.io/PussyKit/install.html)
-- [Releases, checksums, source and license materials](https://github.com/PussyKit-ESP32/PussyKit/releases/tag/v0.5.0-beta)
-- [User Guide](docs/getting-started.md) · [34-entry app catalog and guides](docs/application-guides.md) · [Developer Guide](docs/developer-center.md)
+- [Releases, checksums, source and license materials](https://github.com/PussyKit-ESP32/PussyKit/releases/tag/v0.5.1-beta)
+- [User Guide](docs/getting-started.md) · [35-entry app catalog and guides](docs/application-guides.md) · [Developer Guide](docs/developer-center.md)
 - [Official MeowKit Discord](https://discord.com/invite/jSKvJXFmMM) · [Issues](https://github.com/PussyKit-ESP32/PussyKit/issues) · [Discussions](https://github.com/PussyKit-ESP32/PussyKit/discussions)
 - [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Licenses & Credits](docs/licenses-credits.md)
 
@@ -71,3 +71,8 @@ Thank you for supporting independent community firmware and permitting redistrib
 ## Public Roadmap 2027
 
 [Website roadmap](https://pussykit-esp32.github.io/PussyKit/roadmap.html) · [Roadmap discussion](https://github.com/PussyKit-ESP32/PussyKit/discussions/3). Webinstaller V2 is PO accepted; full-device restore remains excluded.
+
+
+## PussyPot flagship
+
+PussyPot provides five fictional lab profiles, realtime Discord notifications, visible physical focus and touch controls. [Read the guide](docs/pussypot.md), including central SD /config.txt setup. Dispatched is not a delivery acknowledgement. Use only your authorized lab.

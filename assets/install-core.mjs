@@ -1,8 +1,8 @@
-import {validateInstallEntry} from './update-authorization.mjs?v=w11-i2-20261217';
-import {verifyInstallDevice,registerInstallAuthorization,withInstallWriteLock,reserveInstall,installEraseVerified,installReadbackFinished,installRuntimeFinished} from './update-authorization.mjs?v=w11-i2-20261217';
-import {verifySavedBackups} from './update-backups.mjs?v=w11-i2-20261217';
+import {validateInstallEntry} from './update-authorization.mjs?v=beta051-fw074';
+import {verifyInstallDevice,registerInstallAuthorization,withInstallWriteLock,reserveInstall,installEraseVerified,installReadbackFinished,installRuntimeFinished} from './update-authorization.mjs?v=beta051-fw074';
+import {verifySavedBackups} from './update-backups.mjs?v=beta051-fw074';
 /* First/recovery policy reuses the updater's hardware, layout, OTA and NVS guards. */
-import {APP_OFFSET,APP_SIZE,FLASH_SIZE,requireThat,sha256,verifyHardware,verifyPrefix,settingsProof,verifyAppImage} from './updater-core.mjs?v=w11-i2-20261217';
+import {APP_OFFSET,APP_SIZE,FLASH_SIZE,requireThat,sha256,verifyHardware,verifyPrefix,settingsProof,verifyAppImage} from './updater-core.mjs?v=beta051-fw074';
 export const PHYSICAL_INSTALL_ALLOWED=false;
 const MODES=['factory-first','recovery-app','recovery-factory','recovery-backup'];
 export async function loadProfile(raw,pin,{simulation=false}={}){requireThat(raw instanceof Uint8Array&&raw.length<=131072&&/^[a-f0-9]{64}$/.test(pin)&&await sha256(raw)===pin,'PROFILE_SHA256');let p;try{p=JSON.parse(new TextDecoder().decode(raw));}catch{requireThat(false,'PROFILE_JSON');}

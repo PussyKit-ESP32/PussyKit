@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "baseline": "v0.4.69-dev",
+  "baseline": "v0.4.74-dev",
   "publicationHold": false,
   "githubReleaseBase": "https://github.com/PussyKit-ESP32/PussyKit/releases",
   "categories": [
     {
       "id": "firmware",
       "name": "Firmware",
-      "version": "v0.5.0 Beta / runtime v0.4.69-dev",
-      "state": "Released beta \u00b7 actual firmware runtime v0.4.69-dev",
+      "version": "v0.5.1 Beta / runtime v0.4.74-dev",
+      "state": "Validated beta · PussyPot live Discord notification received by PO",
       "publicApproved": true,
-      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.0-beta/pussykit-v0.4.69-dev-app.bin",
-      "sha256": "7d914b6c621b815587f2e51c4199df40e34610b8765fbad97fd40e215f96a2dd",
-      "note": "v0.5.0 is the release bundle. Download matching source/framework/relink materials with the firmware."
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.1-beta/pussykit-v0.4.74-dev-app.bin",
+      "sha256": "85291241222668b6db83d5a93df5eb45dde6a0370ebc6c0794d521926bd85d5b",
+      "note": "App-only image. Dispatched indicates transmission, not confirmed Discord delivery. Matching source/relink and license materials are provided."
     },
     {
       "id": "windows",
@@ -27,7 +27,7 @@
       "id": "sd-apps",
       "name": "SD Apps",
       "version": null,
-      "state": "Optional packages \u00b7 rights and compatibility review pending",
+      "state": "Optional packages · rights and compatibility review pending",
       "publicApproved": false,
       "url": null,
       "note": "Do not bundle unclear binaries or bypass existing signature checks."
@@ -35,19 +35,19 @@
     {
       "id": "changelog",
       "name": "Changelog",
-      "version": "v0.5.0 Beta",
+      "version": "v0.5.1 Beta",
       "state": "Release notes",
       "publicApproved": true,
-      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/tag/v0.5.0-beta",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/tag/v0.5.1-beta",
       "doc": "changelog",
-      "note": "Development notes are not a public release announcement."
+      "note": "PussyPot live notifications and physical navigation."
     }
   ],
-  "betaVersion": "v0.5.0",
+  "betaVersion": "v0.5.1",
   "webUpdater": {
-    "manifestPath": "data/web-updater-v0.4.69-dev.json",
-    "manifestSha256": "11714020def36eaf77702484f6b898dde3a49e49089b1cdef449fae474f79662",
-    "version": "v0.4.69-dev",
+    "manifestPath": "data/web-updater-v0.4.74-dev.json",
+    "manifestSha256": "346599a89673c414bc828062d3f1b897f579175785fc52e1e11fc3d083dbb0ac",
+    "version": "v0.4.74-dev",
     "physicalFlashApproved": true
   },
   "installationProfiles": [
@@ -56,7 +56,7 @@
       "route": "first",
       "title": "First Installation",
       "manifestPath": "data/install-profiles/factory-first.json",
-      "manifestSha256": "49e494a824161831412af5747a8af97ae78be77d4b8d7fe3c7923c9e1e7b23fa",
+      "manifestSha256": "4f63cf6046256f9d4c6caabeaaa02b4a454fc1c631d49cbb7aa9578703382eb6",
       "enabled": true,
       "blockedReasons": []
     },
@@ -65,7 +65,7 @@
       "route": "recovery",
       "title": "App-only Recovery",
       "manifestPath": "data/install-profiles/recovery-app.json",
-      "manifestSha256": "08ccf4e39e7074034b66524026ac085cb9c4ccbb8229632666df8f90037a5dff",
+      "manifestSha256": "0764721a37bb1ff11c6967a43b5bb5812d6fef4d2f2f49f1e015afb37a37f5fa",
       "enabled": true,
       "blockedReasons": []
     },
@@ -74,7 +74,7 @@
       "route": "recovery",
       "title": "Factory Recovery",
       "manifestPath": "data/install-profiles/recovery-factory.json",
-      "manifestSha256": "7b82e08de7c6eedf8bba503eb0b403ade24c125918ede2546adf1e098a8b1cbc",
+      "manifestSha256": "a6891b6f1fbd84d2f9f8456685a702c1b95ea015e1ee14315d4055f3ddfd7297",
       "enabled": true,
       "blockedReasons": []
     }

@@ -4,6 +4,7 @@ namespace pkcontrol {
 using Navigator=bool(*)(const char* operation,int id,const char** error);
 using Catalog=String(*)();
 void initialize();
+void backgroundBusy(bool(*fn)());
 void deviceEnabled(bool enabled);
 void link(bool mounted,bool connected);
 void tick();

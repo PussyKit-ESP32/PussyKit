@@ -1,5 +1,5 @@
 /* Entirely generated, synthetic fixtures. No device dumps or production BINs. */
-import {crc32,sha256,FLASH_SIZE,APP_OFFSET,Updater} from './updater-core.mjs?v=w11-i2-20261217';
+import {crc32,sha256,FLASH_SIZE,APP_OFFSET,Updater} from './updater-core.mjs?v=beta051-fw074';
 const put=(b,at,n)=>new DataView(b.buffer).setUint32(at,n>>>0,true);
 export function fixturePrefix(){const b=new Uint8Array(0x10000).fill(255);b.fill(0x42,0,64);const parts=[['nvs',1,2,0x9000,0x5000],['otadata',1,0,0xe000,0x2000],['app0',0,0x10,0x10000,0x7f0000],['app1',0,0x11,APP_OFFSET,0x7f0000],['coredump',1,3,0xff0000,0x10000]];
  for(let i=0;i<parts.length;i++){let [name,type,sub,start,size]=parts[i],at=0x8000+i*32;b.fill(0,at,at+32);b[at]=0xaa;b[at+1]=0x50;b[at+2]=type;b[at+3]=sub;put(b,at+4,start);put(b,at+8,size);b.set(new TextEncoder().encode(name),at+12);}

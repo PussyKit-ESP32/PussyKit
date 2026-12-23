@@ -25,6 +25,7 @@
 #include <mbedtls/platform_util.h>
 #include <vector>
 namespace pkcontrol { namespace {
+bool(*backgroundBusyFn)()=nullptr;
 Policy policy;
 pkbrowser::SAS browserSas;bool browserSASMode=false,browserSASReady=false;size_t browserKeyBytes=16;
 pkbrowser::Authorization browser;bool browserPrivateView=false;
@@ -76,6 +77,7 @@ String controlStatus(){return "{\"active\":"+String(active()?"true":"false")+",\
 String settings(){return "{\"brightness\":"+String(sys_get_brightness())+",\"volume\":"+String(sys_get_volume())+",\"led\":"+String(sys_get_led())+",\"timeout\":"+String(settings_get_disp_timeout())+",\"key_sound\":"+String(sys_get_key_sound()?1:0)+",\"sleep_mode\":"+String(settings_get_sleep_mode())+",\"wifi_enabled\":"+String(settings_get_wifi_en()?1:0)+",\"ble_enabled\":"+String(settings_get_ble_en()?1:0)+"}";}
 bool set(const String& key,int value){if((key=="brightness"&&value>=10&&value<=100)){settings_set_brightness(value);return true;}if(key=="volume"&&value>=0&&value<=100){settings_set_volume(value);return true;}if(key=="led"&&value>=0&&value<=100){settings_set_led_bright(value);return true;}if(key=="timeout"&&value>=0&&value<=3600){settings_set_disp_timeout(value);return true;}if(key=="key_sound"&&value<=1){settings_set_key_sound(value);return true;}if(key=="sleep_mode"&&value<=1){settings_set_sleep_mode(value);return true;}return false;}
 }
+void backgroundBusy(bool(*fn)()){backgroundBusyFn=fn;}
 void initialize(){bootId=randomHex(16);challenge=randomHex(16);bootAt=millis();storage=prefs.begin("pk-control",false);isPaired=storage&&prefs.getBytesLength("key")==32;}
 void revoke(){cancelBrowser();firmware_download_cancel_pending();const bool cancelNetwork=networkOwned;policy.cancel(millis());pkremote::clear();sessionToken="";sessionNumber=0;lab=false;labOrigin="";pendingNav.pending=false;if(cancelNetwork&&appCancel)appCancel(appOwner);for(auto& a:actions)if(a.stage==Stage::Queued||a.stage==Stage::Running){a.stage=Stage::Cancelled;a.finished=millis();snprintf(a.error,sizeof(a.error),"SESSION_REVOKED");}}
 void deviceEnabled(bool value){devEnabled=value;if(!value){firmware_download_cancel();pairUntil=0;revoke();}}
@@ -89,7 +91,7 @@ bool active(){return sessionNumber&&policy.authorized(sessionNumber,millis());}
 bool inputAllowed(){if(!active()||PussyKit::screenlock().blocked())return false;if(app=="USB Dev")return false;if(app=="PussySnatcher")return lab;return contextInput;}
 bool targetAllowed(const uint8_t* bssid,const char* origin){if(!active())return !networkOwned;networkOwned=true;return lab&&!memcmp(bssid,labBssid,6)&&(!origin||!origin[0]||labOrigin==origin);}
 void observer(AppObserver fn,AppCancel cancel,void* owner,AppExport exportFn){appExport=exportFn;appObserver=fn;appCancel=cancel;appOwner=owner;if(!owner)networkOwned=false;}
-bool downloadIdle(){return !PussyKit::screenlock().locked()&&!policy.busy()&&!pendingNav.pending&&!networkOwned&&(!appOwner||app=="USB Dev")&&(appId<0||app=="USB Dev");}
+bool downloadIdle(){return (!backgroundBusyFn||!backgroundBusyFn())&&!PussyKit::screenlock().locked()&&!policy.busy()&&!pendingNav.pending&&!networkOwned&&(!appOwner||app=="USB Dev")&&(appId<0||app=="USB Dev");}
 bool frameObservable(){return renderer&&!browserPrivateView;}
 bool browserActive(){return browser.active();}
 void browserCancel(){cancelBrowser();}

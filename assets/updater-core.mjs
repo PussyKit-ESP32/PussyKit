@@ -1,5 +1,5 @@
-import {authorizePublicUpdate,validateEntry,validateLocalTest,withLocalWriteLock,reserveWrite,readbackFinished,runtimeFinished} from './update-authorization.mjs?v=w11-i2-20261217';
-import {verifySavedBackups} from './update-backups.mjs?v=w11-i2-20261217';
+import {authorizePublicUpdate,validateEntry,validateLocalTest,withLocalWriteLock,reserveWrite,readbackFinished,runtimeFinished} from './update-authorization.mjs?v=beta051-fw074';
+import {verifySavedBackups} from './update-backups.mjs?v=beta051-fw074';
 /* Local updater policy. No browser APIs, firmware writes or credentials here. */
 export const APP_OFFSET=0x800000, APP_SIZE=0x7f0000, FLASH_SIZE=0x1000000;
 export class UpdateError extends Error{constructor(code){super(code);this.code=code;}}

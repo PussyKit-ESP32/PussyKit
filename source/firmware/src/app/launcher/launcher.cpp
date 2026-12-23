@@ -1,3 +1,4 @@
+#include "../../system/pussypot/pot_runtime.h"
 #include "../../system/devlink/pk_cdc_log.h"
 #include "../../system/devlink/devlink.h"
 #include "../../system/devlink/control_runtime.h"
@@ -148,6 +149,7 @@ void pussysense_status_led(bool pulse) {
 /* Shutdown / auto-off animation: 4 × red blink, then LED off before powerOFF. */
 static void _shutdown_led_anim(void)
 {
+    PussyPot::stop();
     settings_flush();
     meow_xp_flush();     /* push the latest XP to SD before power-off */
     if (!s_shutdown_dev) return;
@@ -326,8 +328,10 @@ void Launcher::onLoop()
     if(PussyKit::screenlock().locked()){lv_label_set_text(lockHint,"Locked: hold A+B 1.5s to unlock");lv_obj_clear_flag(lockHint,LV_OBJ_FLAG_HIDDEN);}
     else lv_obj_add_flag(lockHint,LV_OBJ_FLAG_HIDDEN);
     String devView=_app_running ? _mooncake.getAppInfo(_running_app_id).name.c_str() : "Launcher";
+    pkcontrol::backgroundBusy(PussyPot::busy);
     controlContext();
     pk_dev_tick(devView.c_str());
+    PussyPot::tick();
     /* Flush dirty settings to NVS after debounce — ~0 cost when clean */
     settings_tick();
     if (firmware_download_tick()) return;
@@ -440,7 +444,7 @@ void Launcher::onLoop()
                  * alive, background services running). On battery → drop into ESP32
                  * light-sleep for real power saving; any button wakes it, and the
                  * battery backstop powers off at ≤ POWER_SLEEP_MIN_PCT. */
-                if (s_screen_off && !usb_msc_is_active()
+                if (s_screen_off && !PussyPot::keeping() && !usb_msc_is_active()
                     && !power_is_charging() && !power_vbus_present()) {
                     pk_stop_boot_sound();
                     settings_flush();                 /* persist before sleeping */
@@ -462,7 +466,7 @@ void Launcher::onLoop()
                                          ? (uint32_t)disp_to * 5 / 2
                                          : 300u;
                 if (off_threshold < 300u) off_threshold = 300u;
-                if (idle_s >= off_threshold
+                if (!PussyPot::keeping() && idle_s >= off_threshold
                     && !power_is_charging()
                     && !usb_msc_is_active()) {
                     pk_cdc_log().printf("[Launcher] Idle %lus — auto power-off\n",
@@ -769,6 +773,7 @@ void Launcher::handleAppSelection()
     const char* selId = ui_apps_menu_get_selected_id();
     if (!selId || selId[0] == '\0') return;
     if(pkcontrol::active()&&!pkcontrol::canOpen(selId)){ui_apps_menu_clear_selected();return;}
+    if(PussyPot::busy() && strcmp(selId,"PussyPot")){PussyPot::stop();ui_apps_menu_clear_selected();return;}
     pk_stop_boot_sound(); // Join boot PCM before native/Lua/ELF audio takeover.
 
     mk_events_flush();
@@ -1003,6 +1008,7 @@ bool Launcher::controlNavigate(const char* op,int id,const char** error){
     if(!strcmp(op,"OPEN")){
         auto all=_mooncake.getAllAppInfo();if(id<0||id>=int(all.size())||!pkcontrol::canOpen(all[id].name.c_str())){*error="APP_CAPABILITY_DENIED";return false;}
     }
+    if(PussyPot::busy() && strcmp(op,"HOME") && strcmp(op,"APPS")){*error="PUSSYPOT_ACTIVE";return false;}
     if(_app_running){PussyRecon::cancelFoxTransfer();if(ui_apps_menu)lv_disp_load_scr(ui_apps_menu);_mooncake.closeApp(_running_app_id);_mooncake.update();_running_app_id=-1;_app_running=false;returnToUI();}
     if(!strcmp(op,"OPEN")){pk_stop_boot_sound();mk_events_flush();_running_app_id=id;meow_xp_app_open(id);_mooncake.openApp(id);_app_running=true;}
     else {lv_obj_t* target=!strcmp(op,"HOME")?ui_home:!strcmp(op,"APPS")?ui_apps_menu:!strcmp(op,"SETTINGS")?ui_settings:nullptr;if(!target){*error="SCREEN_UNAVAILABLE";return false;}lv_scr_load(target);lv_obj_invalidate(target);}

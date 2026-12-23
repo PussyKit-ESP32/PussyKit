@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "betaVersion": "v0.5.0",
-  "firmwareBaseline": "v0.4.69-dev",
+  "betaVersion": "v0.5.1",
+  "firmwareBaseline": "v0.4.74-dev",
   "flashEnabled": true,
   "imagesApproved": true,
   "hardwareCompatibilityApproved": true,

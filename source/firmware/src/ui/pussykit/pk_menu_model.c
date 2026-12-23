@@ -2,7 +2,7 @@
 #include <string.h>
 static const char *names[] = {"Wi-Fi","Bluetooth","Infrared","USB","Media","Utilities","Games"};
 static const struct { const char *id; int category; } mapping[] = {
-    {"elf:wifianalyzer",0},{"elf:deauthdetect",0},{"elf:probesniffer",0},{"elf:rogueradar",0},{"MeowGotchi",0},{"PussySense",0},{"PussyFox",0},{"PussyWiFi",0},{"PussySnatcher",0},{"PussyInk",0},{"Capture",0},{"PussyLoot",5},
+    {"elf:wifianalyzer",0},{"elf:deauthdetect",0},{"elf:probesniffer",0},{"elf:rogueradar",0},{"MeowGotchi",0},{"PussySense",0},{"PussyFox",0},{"PussyWiFi",0},{"PussySnatcher",0},{"PussyInk",0},{"PussyPot",0},{"Capture",0},{"PussyLoot",5},
     {"Air Mouse",1},{"BLE Spam",1},{"elf:blespamdetect",1},{"elf:trackerdetect",1},
     {"Infrared",2},{"Bad USB",3},{"USB Dev",3},{"VU Meter",4},{"elf:meowplayer",4},{"lua:meowplayer",4},
     {"Matrix Rain",6}

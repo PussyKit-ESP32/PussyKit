@@ -1,6 +1,35 @@
 {
-  "baseline": "v0.5.0 beta candidate",
+  "baseline": "v0.5.1 Beta / runtime v0.4.74-dev",
   "apps": [
+    {
+      "id": "pussypot",
+      "name": "PussyPot",
+      "kind": "collection",
+      "tag": "Flagship · observe your lab",
+      "intro": "A bounded, fictional network honeypot for your own authorized lab, with live activity and realtime Discord notifications.",
+      "features": [
+        "Five profiles: Linux Server, IoT, Router, NAS and Custom",
+        "Fictional HTTP and Telnet services; no real shell execution",
+        "Live activity, visitors, sessions, SD logging and TXT/CSV/JSON export",
+        "Central /config.txt configuration, Send test and automatic Discord events",
+        "Physical navigation, touch and explicit STOP"
+      ],
+      "requirements": [
+        "MeowKit ESP32-S3 on an authorized private Wi-Fi LAN",
+        "SD card for /config.txt and persistent history",
+        "Internet access and a configured webhook for Discord"
+      ],
+      "limitations": [
+        "Dispatched confirms local request transmission, not Discord delivery.",
+        "No automatic resend; exactly-once delivery is not guaranteed.",
+        "Use only synthetic data and authorized lab clients.",
+        "This release was accepted with one live command notification; not an exhaustive profile or endurance test."
+      ],
+      "screens": [],
+      "status": "Hardware validated: live .74 Discord event received; .73 controls retained",
+      "doc": "pussypot",
+      "publicDownload": true
+    },
     {
       "id": "pussysense",
       "name": "PussySense",
@@ -24,7 +53,7 @@
         "sense",
         "sense-evidence"
       ],
-      "status": "Software tested \u00b7 hardware review open",
+      "status": "Software tested · hardware review open",
       "doc": "pussysense",
       "publicDownload": false
     },
@@ -50,7 +79,7 @@
       "screens": [
         "snatcher"
       ],
-      "status": "Historical portal results \u00b7 current hardware review open",
+      "status": "Historical portal results · current hardware review open",
       "doc": "pussysnatcher",
       "publicDownload": false
     },
@@ -78,7 +107,7 @@
         "ink",
         "ink-preview"
       ],
-      "status": "Native Canon printing accepted on v0.4.64 \u00b7 .65 untested",
+      "status": "Native Canon printing accepted on v0.4.64 · .65 untested",
       "doc": "pussyink",
       "publicDownload": false
     },
@@ -106,7 +135,7 @@
         "pulse",
         "pulse-menu"
       ],
-      "status": "Windows/runtime partial acceptance \u00b7 USB delivery finding open",
+      "status": "Windows/runtime partial acceptance · USB delivery finding open",
       "doc": "pussypulse",
       "publicDownload": false
     },
@@ -133,7 +162,7 @@
         "fox",
         "fox-unknown"
       ],
-      "status": "Software tested \u00b7 hardware review open",
+      "status": "Software tested · hardware review open",
       "doc": "pussyfox",
       "publicDownload": false
     },
@@ -160,7 +189,7 @@
         "wifi",
         "wifi-channels"
       ],
-      "status": "Software tested \u00b7 hardware review open",
+      "status": "Software tested · hardware review open",
       "doc": "pussywifi",
       "publicDownload": false
     },
@@ -186,7 +215,7 @@
         "loot",
         "loot-detail"
       ],
-      "status": "Software tested \u00b7 hardware review open",
+      "status": "Software tested · hardware review open",
       "doc": "pussyloot",
       "publicDownload": false
     },
@@ -211,7 +240,7 @@
       "screens": [
         "capture"
       ],
-      "status": "Software tested \u00b7 hardware review open",
+      "status": "Software tested · hardware review open",
       "doc": "capture",
       "publicDownload": false
     },
@@ -238,7 +267,7 @@
       "screens": [
         "usb"
       ],
-      "status": "Historical v0.4.52 control evidence \u00b7 .65 review open",
+      "status": "Historical v0.4.52 control evidence · .65 review open",
       "doc": "developer-center",
       "publicDownload": false
     },
@@ -258,7 +287,7 @@
         "Hardware acceptance for v0.4.65 is deferred."
       ],
       "screens": [],
-      "status": "Included in build \u00b7 hardware acceptance open",
+      "status": "Included in build · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -278,7 +307,7 @@
         "Hardware acceptance for v0.4.65 is deferred."
       ],
       "screens": [],
-      "status": "Included in build \u00b7 hardware acceptance open",
+      "status": "Included in build · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -298,7 +327,7 @@
         "Hardware acceptance for v0.4.65 is deferred."
       ],
       "screens": [],
-      "status": "Included in build \u00b7 hardware acceptance open",
+      "status": "Included in build · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -318,7 +347,7 @@
         "Hardware acceptance for v0.4.65 is deferred."
       ],
       "screens": [],
-      "status": "Included in build \u00b7 hardware acceptance open",
+      "status": "Included in build · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -338,7 +367,7 @@
         "Hardware acceptance for v0.4.65 is deferred."
       ],
       "screens": [],
-      "status": "Included in build \u00b7 hardware acceptance open",
+      "status": "Included in build · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -358,7 +387,7 @@
         "Hardware acceptance for v0.4.65 is deferred."
       ],
       "screens": [],
-      "status": "Included in build \u00b7 hardware acceptance open",
+      "status": "Included in build · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -378,7 +407,7 @@
         "Hardware acceptance for v0.4.65 is deferred."
       ],
       "screens": [],
-      "status": "Included in build \u00b7 hardware acceptance open",
+      "status": "Included in build · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -398,7 +427,7 @@
         "Hardware acceptance for v0.4.65 is deferred."
       ],
       "screens": [],
-      "status": "Included in build \u00b7 hardware acceptance open",
+      "status": "Included in build · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -419,7 +448,7 @@
         "Opt-in: not registered when Lua apps are disabled."
       ],
       "screens": [],
-      "status": "Included in build \u00b7 hardware acceptance open",
+      "status": "Included in build · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -439,7 +468,7 @@
         "Package presence does not mean installed or hardware accepted."
       ],
       "screens": [],
-      "status": "Package present \u00b7 hardware acceptance open",
+      "status": "Package present · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -459,7 +488,7 @@
         "Package presence does not mean installed or hardware accepted."
       ],
       "screens": [],
-      "status": "Package present \u00b7 hardware acceptance open",
+      "status": "Package present · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -479,7 +508,7 @@
         "Package presence does not mean installed or hardware accepted."
       ],
       "screens": [],
-      "status": "Package present \u00b7 hardware acceptance open",
+      "status": "Package present · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -499,7 +528,7 @@
         "Package presence does not mean installed or hardware accepted."
       ],
       "screens": [],
-      "status": "Package present \u00b7 hardware acceptance open",
+      "status": "Package present · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -519,7 +548,7 @@
         "Package presence does not mean installed or hardware accepted."
       ],
       "screens": [],
-      "status": "Package present \u00b7 hardware acceptance open",
+      "status": "Package present · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -539,7 +568,7 @@
         "Package presence does not mean installed or hardware accepted."
       ],
       "screens": [],
-      "status": "Package present \u00b7 hardware acceptance open",
+      "status": "Package present · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -559,7 +588,7 @@
         "Package presence does not mean installed or hardware accepted."
       ],
       "screens": [],
-      "status": "Package present \u00b7 hardware acceptance open",
+      "status": "Package present · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -579,7 +608,7 @@
         "Package presence does not mean installed or hardware accepted."
       ],
       "screens": [],
-      "status": "Package present \u00b7 hardware acceptance open",
+      "status": "Package present · hardware acceptance open",
       "doc": "application-guides",
       "publicDownload": false
     },
@@ -602,7 +631,7 @@
       "screens": [
         "settings"
       ],
-      "status": "Software tested \u00b7 hardware review open",
+      "status": "Software tested · hardware review open",
       "doc": "system-settings",
       "publicDownload": false
     },
@@ -625,7 +654,7 @@
       "screens": [
         "clock"
       ],
-      "status": "Software tested \u00b7 hardware review open",
+      "status": "Software tested · hardware review open",
       "doc": "system-settings",
       "publicDownload": false
     },
@@ -648,7 +677,7 @@
       "screens": [
         "files"
       ],
-      "status": "Software tested \u00b7 hardware review open",
+      "status": "Software tested · hardware review open",
       "doc": "system-settings",
       "publicDownload": false
     },
@@ -669,7 +698,7 @@
         "Hardware review for v0.4.65 is deferred."
       ],
       "screens": [],
-      "status": "Software tested \u00b7 hardware review open",
+      "status": "Software tested · hardware review open",
       "doc": "system-settings",
       "publicDownload": false
     },
@@ -690,7 +719,7 @@
         "Hardware review for v0.4.65 is deferred."
       ],
       "screens": [],
-      "status": "Software tested \u00b7 hardware review open",
+      "status": "Software tested · hardware review open",
       "doc": "system-settings",
       "publicDownload": false
     },
@@ -711,7 +740,7 @@
         "Hardware review for v0.4.65 is deferred."
       ],
       "screens": [],
-      "status": "Software tested \u00b7 hardware review open",
+      "status": "Software tested · hardware review open",
       "doc": "system-settings",
       "publicDownload": false
     },
@@ -732,7 +761,7 @@
         "Hardware review for v0.4.65 is deferred."
       ],
       "screens": [],
-      "status": "Software tested \u00b7 hardware review open",
+      "status": "Software tested · hardware review open",
       "doc": "system-settings",
       "publicDownload": false
     },
@@ -753,7 +782,7 @@
         "Hardware review for v0.4.65 is deferred."
       ],
       "screens": [],
-      "status": "Software tested \u00b7 hardware review open",
+      "status": "Software tested · hardware review open",
       "doc": "system-settings",
       "publicDownload": false
     }

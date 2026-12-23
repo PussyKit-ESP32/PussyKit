@@ -1,7 +1,7 @@
-import {installerSite} from './v2-site-policy.mjs?v=w11-i2-20261217';
-import {PUBLIC_RELEASE} from './public-release-policy.mjs?v=w11-i2-20261217';
+import {installerSite} from './v2-site-policy.mjs?v=beta051-fw074';
+import {PUBLIC_RELEASE} from './public-release-policy.mjs?v=beta051-fw074';
 /* Local PO test safety gate, not device authentication or publisher attestation. */
-import {requireThat,sha256,mac,APP_OFFSET,verifyRelease} from './updater-core.mjs?v=w11-i2-20261217';
+import {requireThat,sha256,mac,APP_OFFSET,verifyRelease} from './updater-core.mjs?v=beta051-fw074';
 const grants=new WeakMap(),permits=new WeakMap();
 const browserEntries=new WeakMap();
 // RAM-only handoff receipt, attached only after authenticated ACK and same-chip ROM selection.

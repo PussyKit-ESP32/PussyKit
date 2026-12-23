@@ -1,9 +1,9 @@
-import {installerSite} from './v2-site-policy.mjs?v=w11-i2-20261217';
-import {PUBLIC_RELEASE} from './public-release-policy.mjs?v=w11-i2-20261217';
+import {installerSite} from './v2-site-policy.mjs?v=beta051-fw074';
+import {PUBLIC_RELEASE} from './public-release-policy.mjs?v=beta051-fw074';
 /* Temporary device-displayed key only. No pairing, DPAPI, key storage or firmware write. */
-import {requireThat,sha256,mac,UpdateError} from './updater-core.mjs?v=w11-i2-20261217';
-import {decodeReply,BootloaderFlow} from './bootloader-entry.mjs?v=w11-i2-20261217';
-import {loopback,recordBrowserEntry} from './update-authorization.mjs?v=w11-i2-20261217';
+import {requireThat,sha256,mac,UpdateError} from './updater-core.mjs?v=beta051-fw074';
+import {decodeReply,BootloaderFlow} from './bootloader-entry.mjs?v=beta051-fw074';
+import {loopback,recordBrowserEntry} from './update-authorization.mjs?v=beta051-fw074';
 const enc=new TextEncoder(),hex=b=>[...b].map(x=>x.toString(16).padStart(2,'0')).join('');
 const field=s=>`${s.length}:${s}`;
 export const transcript=(caps,client,server,manifest,image)=>'PKB1'+[caps.device,caps.boot_id,client,server,'download-once',manifest,image].map(field).join('');

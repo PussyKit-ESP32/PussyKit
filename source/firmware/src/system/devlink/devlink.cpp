@@ -1,3 +1,4 @@
+#include "../config_manager.h"
 #include "devlink.h"
 #include "control_runtime.h"
 #include "../firmware_update.h"
@@ -54,7 +55,7 @@ void command(String cmd){
  if(SD_MMC.cardType()==CARD_NONE){error("no SD card");return;}
  if(cmd.startsWith("LIST ")){int split=cmd.indexOf(' ',5);unsigned long skip;if(split<0||!number(cmd.substring(5,split),skip)){error("list offset");return;}String path=cmd.substring(split+1);if(!pathOK(path)){error("path");return;}File f=SD_MMC.open(path);if(!f||!f.isDirectory()){error("directory unavailable");return;}String out="LIST ";unsigned count=0,index=0;while(true){File e=f.openNextFile();if(!e)break;if(index++<skip){e.close();continue;}String name=e.name();if(!pathOK(String("/")+name)){e.close();continue;}String row=String(e.isDirectory()?"D":"F")+"\t"+e.size()+"\t"+name+"\n";if(out.length()+row.length()>1800||count>=32){e.close();out+="NEXT "+String(index-1)+"\n";break;}out+=row;++count;e.close();}f.close(); // Encode listing so response stays on one line.
  char b[2561];size_t n=0;if(mbedtls_base64_encode((unsigned char*)b,sizeof(b),&n,(const unsigned char*)out.c_str(),out.length())){error("listing encoding");return;}b[n]=0;reply(String("LIST ")+b);return;}
- if(cmd.startsWith("READ ")){int split=cmd.indexOf(' ',5);unsigned long pos;if(split<0||!number(cmd.substring(5,split),pos)){error("read offset");return;}String path=cmd.substring(split+1);if(!pathOK(path)){error("path");return;}File f=SD_MMC.open(path,FILE_READ);if(!f||f.isDirectory()||pos>f.size()||!f.seek(pos)){error("file unavailable");return;}uint8_t b[Block];size_t n=f.read(b,sizeof(b));f.close();block(b,n);return;}
+ if(cmd.startsWith("READ ")){int split=cmd.indexOf(' ',5);unsigned long pos;if(split<0||!number(cmd.substring(5,split),pos)){error("read offset");return;}String path=cmd.substring(split+1);if(!pathOK(path)){error("path");return;}if(PKConfig::privatePath(path.c_str())){error("private configuration");return;}File f=SD_MMC.open(path,FILE_READ);if(!f||f.isDirectory()||pos>f.size()||!f.seek(pos)){error("file unavailable");return;}uint8_t b[Block];size_t n=f.read(b,sizeof(b));f.close();block(b,n);return;}
  error("unknown command");
 }
 }
