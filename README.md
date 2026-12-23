@@ -10,6 +10,10 @@ Public release **v0.5.1 Beta** bundles existing firmware **v0.4.74-dev**. Applic
 - [Official MeowKit Discord](https://discord.com/invite/jSKvJXFmMM) · [Issues](https://github.com/PussyKit-ESP32/PussyKit/issues) · [Discussions](https://github.com/PussyKit-ESP32/PussyKit/discussions)
 - [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Licenses & Credits](docs/licenses-credits.md)
 
+## Optional PussyIR SD data
+
+[PussyIR SD Data Pack v1.1](https://github.com/PussyKit-ESP32/PussyKit/releases/tag/pussyir-sd-v1.1) is a separate, optional download: 4,924 profiles and 99,078 commands. Requires PussyIR-capable firmware (validated on v0.4.75-dev); no firmware or settings are changed. Current v0.5.1 Beta firmware remains v0.4.74-dev. [Installation, sources and coverage](docs/pussyir-data-packs.md).
+
 ## The PussyKit Collection
 
 PussySense, PussySnatcher, PussyInk, PussyPulse, PussyFox, PussyWiFi, PussyLoot, Capture and USB Dev. See each guide for equipment, settings, logging and limitations. Use active radio, portal and HID features only with explicit authorization.
