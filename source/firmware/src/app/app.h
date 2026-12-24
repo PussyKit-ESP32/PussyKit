@@ -22,7 +22,7 @@
 #include "app_06/air_mouse.h"   /* Air Mouse    */
 #include "app_07/ble_spam.h"    /* BLE Spam     */
 #include "app_08/badusb.h"      /* Bad USB      */
-#include "app_09/infrared.h"    /* Infrared     */
+#include "pussyir/pussyir_app.h"    /* Infrared     */
 #include "app_10/app_10.h"      /* MeowGotchi    */
 #include "app_18/app_18.h"      /* Script Runner     */
 #include "pussysense/pussysense.h"
@@ -64,7 +64,7 @@ inline MOONCAKE::APPS::AppLua* registerAllApps(mooncake::Mooncake& mc, DEVICES* 
     mc.installApp(std::make_unique<MOONCAKE::APPS::App06>(dev));     /* app_06  Air Mouse    */
     mc.installApp(std::make_unique<MOONCAKE::APPS::App07>(dev));     /* app_07  BLE Spam     */
     mc.installApp(std::make_unique<MOONCAKE::APPS::AppBadUSB>(dev)); /* app_08  Bad USB      */
-    mc.installApp(std::make_unique<MOONCAKE::APPS::App09>(dev));     /* app_09  Infrared     */
+    mc.installApp(std::make_unique<MOONCAKE::APPS::PussyIRApp>(dev));     /* app_09  Infrared     */
     mc.installApp(std::make_unique<MOONCAKE::APPS::App10>(dev));     /* app_10  MeowGotchi   */
     mc.installApp(std::make_unique<MOONCAKE::APPS::App18>(dev));     /* app_18  Script Runner */
     /* Lua installable-app platform — opt-in (Settings ▸ Features). When off it is

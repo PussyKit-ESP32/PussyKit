@@ -12,6 +12,6 @@ inline bool lvglRenderer(const char* name){
  return name&&(!strcmp(name,"PCMonitor")||!strcmp(name,"USB Dev")||
  !strcmp(name,"PussySnatcher")||!strcmp(name,"PussySense")||
  !strcmp(name,"PussyFox")||!strcmp(name,"PussyWiFi")||
- !strcmp(name,"PussyLoot")||!strcmp(name,"Capture")||!strcmp(name,"PussyInk")||!strcmp(name,"PussyPot"));
+ !strcmp(name,"PussyLoot")||!strcmp(name,"Capture")||!strcmp(name,"PussyInk")||!strcmp(name,"PussyPot")||!strcmp(name,"PussyIR"));
 }
 }

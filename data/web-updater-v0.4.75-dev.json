@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "route": "update",
+  "hardware": "MeowKit-ESP32-S3-N16R8",
+  "version": "v0.4.75-dev",
+  "critical": true,
+  "criticalReason": "Existing critical installer safeguards retained for the public PussyIR update; only app1 changes, settings schema 3 is preserved and recognized source/layout checks remain mandatory.",
+  "baselineBound": true,
+  "dependenciesUnchanged": true,
+  "bootloaderUnchanged": true,
+  "partitionsUnchanged": true,
+  "versionOnlyConfig": false,
+  "changedFiles": [
+    "src/app/app.h",
+    "src/app/pussyir/ir_view.cpp",
+    "src/app/pussyir/ir_view.h",
+    "src/app/pussyir/pussyir_app.cpp",
+    "src/app/pussyir/pussyir_app.h",
+    "src/bsp/config.h",
+    "src/system/devlink/control_apps.h",
+    "src/system/pussyir/ir_device.cpp",
+    "src/system/pussyir/ir_device.h",
+    "src/system/pussyir/ir_model.cpp",
+    "src/system/pussyir/ir_model.h",
+    "src/system/pussyir/ir_storage.cpp",
+    "src/system/pussyir/ir_storage.h",
+    "src/ui/pussykit/pk_menu_model.c"
+  ],
+  "settingsSchema": 3,
+  "settingsPolicy": "same-schema-no-restore",
+  "image": {
+    "offset": 8388608,
+    "bytes": 4806624,
+    "sha256": "32c4895dff36655929304fb560c36ef76ca9465443ec6e9500c414c018d0d5c5"
+  },
+  "layout": {
+    "bootloaderBytes": 13696,
+    "bootloaderSha256": "2da382bb2de6069e2c5f48a8bc8e9d5fc2d2d35bdd1d674de42d74c6a66f2c02",
+    "partitionSha256": "183185576d32d19053c27c52ecad326f7a9358e43a6cf4c0f3d7447f81d7db2a"
+  },
+  "sources": [
+    {
+      "version": "v0.4.69-dev",
+      "bytes": 4628640,
+      "sha256": "7d914b6c621b815587f2e51c4199df40e34610b8765fbad97fd40e215f96a2dd",
+      "md5": "bc985e91f353ca8fabd2d3d97861edeb",
+      "settingsSchema": 3
+    },
+    {
+      "version": "v0.4.74-dev",
+      "bytes": 4762736,
+      "sha256": "85291241222668b6db83d5a93df5eb45dde6a0370ebc6c0794d521926bd85d5b",
+      "md5": "27b3eebf869371f389a692bddabe15cd",
+      "settingsSchema": 3
+    },
+    {
+      "version": "v0.4.75-dev",
+      "bytes": 4806624,
+      "sha256": "32c4895dff36655929304fb560c36ef76ca9465443ec6e9500c414c018d0d5c5",
+      "md5": "417ccc1a87e3965b4a254c6c4d3baeed",
+      "settingsSchema": 3
+    }
+  ],
+  "approvals": {
+    "hardware": true,
+    "rights": true,
+    "publication": true
+  },
+  "sourceEvidenceSha256": "daddf12deef5737d869dd1f31486e81d55c38398c88a2adc64a736abd767175d",
+  "publicationHold": false
+}

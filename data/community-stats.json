@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "measuredAt": "2026-12-24T09:51:40.387206+00:00",
+  "firmwareDownloads": 13,
+  "sdDataPackDownloads": 3,
+  "stars": 1,
+  "successfulBrowserInstallations": null,
+  "geo": {
+    "status": "not_configured",
+    "provider": "Cloudflare",
+    "metric": "website_visits",
+    "from": null,
+    "countries": []
+  }
+}

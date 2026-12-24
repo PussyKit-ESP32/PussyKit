@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "baseline": "v0.4.74-dev",
+  "baseline": "v0.4.75-dev",
   "publicationHold": false,
   "githubReleaseBase": "https://github.com/PussyKit-ESP32/PussyKit/releases",
   "categories": [
     {
       "id": "firmware",
       "name": "Firmware",
-      "version": "v0.5.1 Beta / runtime v0.4.74-dev",
-      "state": "Validated beta · PussyPot live Discord notification received by PO",
+      "version": "v0.5.2 Beta / runtime v0.4.75-dev",
+      "state": "PO accepted · PussyIR hardware functionality",
       "publicApproved": true,
-      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.1-beta/pussykit-v0.4.74-dev-app.bin",
-      "sha256": "85291241222668b6db83d5a93df5eb45dde6a0370ebc6c0794d521926bd85d5b",
-      "note": "App-only image. Dispatched indicates transmission, not confirmed Discord delivery. Matching source/relink and license materials are provided."
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.2-beta/pussykit-v0.4.75-dev-app.bin",
+      "sha256": "32c4895dff36655929304fb560c36ef76ca9465443ec6e9500c414c018d0d5c5",
+      "note": "App-only PussyIR release. Optional IR database is downloaded separately. Matching source/relink and license materials are provided."
     },
     {
       "id": "windows",
@@ -35,19 +35,19 @@
     {
       "id": "changelog",
       "name": "Changelog",
-      "version": "v0.5.1 Beta",
+      "version": "v0.5.2 Beta",
       "state": "Release notes",
       "publicApproved": true,
-      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/tag/v0.5.1-beta",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/tag/v0.5.2-beta",
       "doc": "changelog",
-      "note": "PussyPot live notifications and physical navigation."
+      "note": "PussyIR remote manager, learning and offline SD database."
     }
   ],
-  "betaVersion": "v0.5.1",
+  "betaVersion": "v0.5.2",
   "webUpdater": {
-    "manifestPath": "data/web-updater-v0.4.74-dev.json",
-    "manifestSha256": "346599a89673c414bc828062d3f1b897f579175785fc52e1e11fc3d083dbb0ac",
-    "version": "v0.4.74-dev",
+    "manifestPath": "data/web-updater-v0.4.75-dev.json",
+    "manifestSha256": "d12f01308c97111f0596ebec55a660a63c5d2d3ae92020e5f0bf62da8cce6f7b",
+    "version": "v0.4.75-dev",
     "physicalFlashApproved": true
   },
   "installationProfiles": [
@@ -56,7 +56,7 @@
       "route": "first",
       "title": "First Installation",
       "manifestPath": "data/install-profiles/factory-first.json",
-      "manifestSha256": "4f63cf6046256f9d4c6caabeaaa02b4a454fc1c631d49cbb7aa9578703382eb6",
+      "manifestSha256": "4b6b233f8dacaf950faad8d906c8d86368fcc483fcfe1e8c571aed26d07c2a38",
       "enabled": true,
       "blockedReasons": []
     },
@@ -65,7 +65,7 @@
       "route": "recovery",
       "title": "App-only Recovery",
       "manifestPath": "data/install-profiles/recovery-app.json",
-      "manifestSha256": "0764721a37bb1ff11c6967a43b5bb5812d6fef4d2f2f49f1e015afb37a37f5fa",
+      "manifestSha256": "04603db33d485cbe2af4082c503f6d8e8d2ead35912fd33a1a336128d78687e7",
       "enabled": true,
       "blockedReasons": []
     },
@@ -74,7 +74,7 @@
       "route": "recovery",
       "title": "Factory Recovery",
       "manifestPath": "data/install-profiles/recovery-factory.json",
-      "manifestSha256": "a6891b6f1fbd84d2f9f8456685a702c1b95ea015e1ee14315d4055f3ddfd7297",
+      "manifestSha256": "83847badf2da8b7718394c5c179424aab91813135801966c46e08e96cb7bfacd",
       "enabled": true,
       "blockedReasons": []
     }

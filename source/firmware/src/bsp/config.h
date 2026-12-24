@@ -15,7 +15,7 @@
  * ═══════════════════════════════════════════════════════════════ */
 #define BSP_VERSION                 "v1.0"
 #define PROJECT_NAME                "PussyKit"
-#define PUSSYKIT_FW_VERSION         "v0.4.74-dev"
+#define PUSSYKIT_FW_VERSION         "v0.4.75-dev"
 
 /* Custom firmware (this fork) version — shown in Settings > About. */
 #define MEOWGOTCHI_FW_VERSION       "v0.11.2"

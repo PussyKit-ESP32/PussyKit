@@ -1,5 +1,5 @@
 {
-  "baseline": "v0.5.1 Beta / runtime v0.4.74-dev",
+  "baseline": "v0.5.2 Beta / runtime v0.4.75-dev",
   "apps": [
     {
       "id": "pussypot",
@@ -372,24 +372,40 @@
       "publicDownload": false
     },
     {
-      "id": "infrared",
-      "name": "Infrared",
-      "kind": "builtin",
-      "tag": "Adapted upstream app",
-      "intro": "Receive, store and send IR signals; universal remote workflows.",
+      "id": "pussyir",
+      "name": "PussyIR",
+      "kind": "collection",
+      "tag": "Learn it. Save it. Control it.",
+      "intro": "Your own IR remotes, together on MeowKit. Learn original buttons, browse offline profiles and save graphical remotes you can use again.",
       "features": [
-        "Receive, store and send IR signals; universal remote workflows."
+        "Six routes: My Remotes, Find Remote, Learn Remote, IR Database, Favorites and Last Used Remote",
+        "Native protocol detection and RAW timing capture; test before saving",
+        "Graphical TV, air-conditioning and generic remotes using actual saved commands",
+        "Room/type organization, rename, delete, add learned buttons and favorites",
+        "Touch, physical directions, A/B and bounded search with Pause/STOP"
       ],
       "requirements": [
-        "MeowKit; app-specific USB/BLE/SD requirements"
+        "MeowKit ESP32-S3 with IR transmitter/receiver",
+        "PussyKit v0.4.75-dev or compatible PussyIR-capable firmware",
+        "SD card for database and saved remotes; optional Data Pack downloaded separately"
       ],
       "limitations": [
-        "Hardware acceptance for v0.4.65 is deferred."
+        "Use only equipment you own or are authorized to control.",
+        "RAW learning assumes 38 kHz / 33% carrier; the receiver does not measure carrier frequency.",
+        "Supported protocols/frame limits apply. AC controls replay saved states; no live appliance state is inferred.",
+        "Controlled Find tests up to 32 Power/On candidates per explicit start; filter first."
       ],
-      "screens": [],
-      "status": "Included in build · hardware acceptance open",
-      "doc": "application-guides",
-      "publicDownload": false
+      "screens": [
+        "pussyir-home",
+        "pussyir-learn"
+      ],
+      "status": "PO functionally accepted on MeowKit hardware · v0.4.75-dev",
+      "doc": "pussyir",
+      "publicDownload": true,
+      "aliases": [
+        "infrared"
+      ],
+      "availability": "Built into PussyKit v0.5.2 Beta / runtime v0.4.75-dev."
     },
     {
       "id": "meowgotchi",

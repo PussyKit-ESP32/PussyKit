@@ -3,7 +3,7 @@
 Optional, firmware-independent SD data. [Download ZIP](https://github.com/PussyKit-ESP32/PussyKit/releases/download/pussyir-sd-v1.1/PussyIR-SD-DataPack-v1.1.zip) · [Release, hashes, credits and detailed growth](https://github.com/PussyKit-ESP32/PussyKit/releases/tag/pussyir-sd-v1.1).
 
 ## Compatibility and installation
-Requires a **PussyIR-capable firmware**, validated against PussyKit v0.4.75-dev. The PO has functionally approved PussyIR .75 on hardware. This pack does not include, install or modify firmware. The current public v0.5.1 Beta firmware remains v0.4.74-dev and does not gain PussyIR by downloading this pack.
+Requires a **PussyIR-capable firmware**, validated against PussyKit v0.4.75-dev. The PO has functionally approved PussyIR .75 on hardware. This pack does not include, install or modify firmware. PussyKit v0.5.2 Beta includes PussyIR with runtime v0.4.75-dev. The data pack remains a separate optional download.
 
 Extract the ZIP at an SD-card root. It supplies only:
 

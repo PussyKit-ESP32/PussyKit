@@ -2,21 +2,21 @@
 
 **Your MeowKit. New possibilities.** Independent, AI-assisted community firmware for MeowKit ESP32-S3. Cherry Bite. Stay curious.
 
-Public release **v0.5.1 Beta** bundles existing firmware **v0.4.74-dev**. Application acceptance is scenario-specific; beta does not mean every feature is hardware-proven.
+Public release **v0.5.2 Beta** bundles PO-accepted firmware **v0.4.75-dev**. Application acceptance is scenario-specific; beta does not mean every feature is hardware-proven.
 
 - [Website](https://pussykit-esp32.github.io/PussyKit/) · [Install](https://pussykit-esp32.github.io/PussyKit/install.html)
-- [Releases, checksums, source and license materials](https://github.com/PussyKit-ESP32/PussyKit/releases/tag/v0.5.1-beta)
+- [Releases, checksums, source and license materials](https://github.com/PussyKit-ESP32/PussyKit/releases/tag/v0.5.2-beta)
 - [User Guide](docs/getting-started.md) · [35-entry app catalog and guides](docs/application-guides.md) · [Developer Guide](docs/developer-center.md)
 - [Official MeowKit Discord](https://discord.com/invite/jSKvJXFmMM) · [Issues](https://github.com/PussyKit-ESP32/PussyKit/issues) · [Discussions](https://github.com/PussyKit-ESP32/PussyKit/discussions)
 - [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Licenses & Credits](docs/licenses-credits.md)
 
 ## Optional PussyIR SD data
 
-[PussyIR SD Data Pack v1.1](https://github.com/PussyKit-ESP32/PussyKit/releases/tag/pussyir-sd-v1.1) is a separate, optional download: 4,924 profiles and 99,078 commands. Requires PussyIR-capable firmware (validated on v0.4.75-dev); no firmware or settings are changed. Current v0.5.1 Beta firmware remains v0.4.74-dev. [Installation, sources and coverage](docs/pussyir-data-packs.md).
+[PussyIR SD Data Pack v1.1](https://github.com/PussyKit-ESP32/PussyKit/releases/tag/pussyir-sd-v1.1) is a separate, optional download: 4,924 profiles and 99,078 commands. Requires PussyIR-capable firmware (validated on v0.4.75-dev); no firmware or settings are changed. PussyKit v0.5.2 Beta includes PussyIR with runtime v0.4.75-dev. [Installation, sources and coverage](docs/pussyir-data-packs.md).
 
 ## The PussyKit Collection
 
-PussySense, PussySnatcher, PussyInk, PussyPulse, PussyFox, PussyWiFi, PussyLoot, Capture and USB Dev. See each guide for equipment, settings, logging and limitations. Use active radio, portal and HID features only with explicit authorization.
+PussyIR, PussySense, PussySnatcher, PussyInk, PussyPulse, PussyFox, PussyWiFi, PussyLoot, Capture and USB Dev. See each guide for equipment, settings, logging and limitations. Use active radio, portal and HID features only with explicit authorization.
 
 The browserinstaller offers guarded First Installation, Update and approved Recovery routes. Full-device restore is excluded. Read data-loss warnings and compatibility checks before connecting; this website change performs no hardware validation.
 
@@ -80,3 +80,8 @@ Thank you for supporting independent community firmware and permitting redistrib
 ## PussyPot flagship
 
 PussyPot provides five fictional lab profiles, realtime Discord notifications, visible physical focus and touch controls. [Read the guide](docs/pussypot.md), including central SD /config.txt setup. Dispatched is not a delivery acknowledgement. Use only your authorized lab.
+
+
+## PussyIR & Around the World
+
+[PussyIR](docs/pussyir.md) manages your own learned and offline IR remotes. The optional SD Data Pack is downloaded separately. The [community dashboard](https://pussykit-esp32.github.io/PussyKit/#global-community) distinguishes real GitHub downloads/stars from website countries and confirmed installations; the latter are not yet measured. [Measurement and privacy details](docs/community-statistics.md).

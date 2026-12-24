@@ -4,9 +4,9 @@
   "enabled": true,
   "mode": "factory-first",
   "hardware": "MeowKit-ESP32-S3-N16R8",
-  "version": "v0.4.74-dev",
+  "version": "v0.4.75-dev",
   "critical": true,
-  "criticalReason": "Existing critical installer safeguards retained for the public PussyPot update; only app1 changes, settings schema 3 is preserved and recognized source/layout checks remain mandatory.",
+  "criticalReason": "Existing critical installer safeguards retained for the public PussyIR update; only app1 changes, settings schema 3 is preserved and recognized source/layout checks remain mandatory.",
   "target": {
     "settingsSchema": 3,
     "restorePolicy": "explicit-only",
@@ -17,8 +17,8 @@
     },
     "image": {
       "offset": 8388608,
-      "bytes": 4762736,
-      "sha256": "85291241222668b6db83d5a93df5eb45dde6a0370ebc6c0794d521926bd85d5b"
+      "bytes": 4806624,
+      "sha256": "32c4895dff36655929304fb560c36ef76ca9465443ec6e9500c414c018d0d5c5"
     }
   },
   "erasePolicy": "explicit-full-chip",
@@ -45,8 +45,8 @@
     {
       "role": "app",
       "offset": 8388608,
-      "bytes": 4762736,
-      "sha256": "85291241222668b6db83d5a93df5eb45dde6a0370ebc6c0794d521926bd85d5b"
+      "bytes": 4806624,
+      "sha256": "32c4895dff36655929304fb560c36ef76ca9465443ec6e9500c414c018d0d5c5"
     }
   ],
   "approvals": {

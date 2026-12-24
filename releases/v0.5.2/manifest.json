@@ -1,0 +1,45 @@
+{
+  "version": "v0.5.2 Beta",
+  "firmwareRuntimeVersion": "v0.4.75-dev",
+  "appOffset": "0x800000",
+  "firmwareSha256": "32c4895dff36655929304fb560c36ef76ca9465443ec6e9500c414c018d0d5c5",
+  "fullDeviceRestoreEnabled": false,
+  "assets": [
+    {
+      "name": "bootloader.bin",
+      "bytes": 13696,
+      "sha256": "2da382bb2de6069e2c5f48a8bc8e9d5fc2d2d35bdd1d674de42d74c6a66f2c02",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.2-beta/bootloader.bin"
+    },
+    {
+      "name": "otadata-app1.bin",
+      "bytes": 8192,
+      "sha256": "a2a9857f292460257b0ad03b30291e797b7de9dec3c029f56343df2e44fe9a6e",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.2-beta/otadata-app1.bin"
+    },
+    {
+      "name": "partitions.bin",
+      "bytes": 3072,
+      "sha256": "183185576d32d19053c27c52ecad326f7a9358e43a6cf4c0f3d7447f81d7db2a",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.2-beta/partitions.bin"
+    },
+    {
+      "name": "pussykit-v0.4.75-dev-app.bin",
+      "bytes": 4806624,
+      "sha256": "32c4895dff36655929304fb560c36ef76ca9465443ec6e9500c414c018d0d5c5",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.2-beta/pussykit-v0.4.75-dev-app.bin"
+    },
+    {
+      "name": "PussyKit-v0.4.75-dev-source.zip",
+      "bytes": 127778383,
+      "sha256": "c14aae9a31ebb8dcb726411b90b8fcf1ecdedc516b89bb153006f6b7e5db7737",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.2-beta/PussyKit-v0.4.75-dev-source.zip"
+    },
+    {
+      "name": "PussyKit-v0.4.75-relink-materials.zip",
+      "bytes": 191239633,
+      "sha256": "fde87af5e78baccdf7e0c6281a749aea0f1deee5167e3ba262f5b8aa964b2103",
+      "url": "https://github.com/PussyKit-ESP32/PussyKit/releases/download/v0.5.2-beta/PussyKit-v0.4.75-relink-materials.zip"
+    }
+  ]
+}

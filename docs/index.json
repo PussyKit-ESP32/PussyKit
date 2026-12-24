@@ -311,6 +311,24 @@
       "title": "PussyPot",
       "file": "pussypot.md",
       "audience": "user"
+    },
+    {
+      "id": "pussyir",
+      "title": "PussyIR",
+      "file": "pussyir.md",
+      "audience": "user"
+    },
+    {
+      "id": "pussyir-data-packs",
+      "title": "Optional PussyIR SD database",
+      "file": "pussyir-data-packs.md",
+      "audience": "user"
+    },
+    {
+      "id": "community-statistics",
+      "title": "Community statistics & privacy",
+      "file": "community-statistics.md",
+      "audience": "user"
     }
   ]
 }

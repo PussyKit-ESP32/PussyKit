@@ -7,3 +7,7 @@ No firmware code was developed or compiled for the v0.5.0 Beta distribution prep
 
 ## v0.4.74-dev
 PussyPot, central SD configuration, physical focus navigation and realtime Discord notifications. The .72 bounded HTTP receive lifecycle is retained without its ACK parser or metadata diagnostics. No automatic resend.
+
+
+## v0.4.75-dev
+PussyIR native remote manager, bounded offline Flipper database browsing, native/RAW learning, graphical remotes, favorites and physical/touch navigation. Existing apps and framework remain unchanged.

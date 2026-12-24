@@ -138,5 +138,21 @@
     "caption": "SD browser · historical host render",
     "publicApproved": false,
     "alt": "SD browser · historical host render"
+  },
+  "pussyir-home": {
+    "src": "assets/screens/DEVICE-PussyIR-home.png",
+    "kind": "hardware",
+    "caption": "PussyIR main menu on MeowKit · actual v0.4.75-dev hardware capture",
+    "publicApproved": true,
+    "alt": "PussyIR main menu on MeowKit · actual v0.4.75-dev hardware capture",
+    "provenanceLabel": "Actual MeowKit hardware capture · v0.4.75-dev"
+  },
+  "pussyir-learn": {
+    "src": "assets/screens/DEVICE-PussyIR-after-test.png",
+    "kind": "hardware",
+    "caption": "Captured SAMSUNG 32-bit signal · actual v0.4.75-dev hardware capture",
+    "publicApproved": true,
+    "alt": "Captured SAMSUNG 32-bit signal · actual v0.4.75-dev hardware capture",
+    "provenanceLabel": "Actual MeowKit hardware capture · v0.4.75-dev"
   }
 }
