@@ -6,9 +6,9 @@
   "stars": 1,
   "successfulBrowserInstallations": null,
   "geo": {
-    "status": "not_configured",
+    "status": "separate_service",
     "provider": "Cloudflare",
-    "metric": "website_visits",
+    "metric": "opt_in_website_events",
     "from": null,
     "countries": []
   }

@@ -1,3 +1,11 @@
+# Global Community Stats V1.0 — 24 December 2026
+
+Website-only update; firmware remains v0.4.75-dev / public v0.5.2 Beta.
+- Optional per-page consent for country-level firmware and SD Pack download requests, plus verified browser-completion events.
+- GitHub download totals and stars remain independent primary measurements. No website visits, unique-user counts or historical geography are inferred.
+- Country map, collection start date and offline fallback; replay/rate/daily-budget protections. No IP/device IDs, cookies or firmware tracking.
+- Validation events excluded from public totals. See [measurements & privacy](docs/community-statistics.md).
+
 # PussyKit v0.5.2 Beta
 
 Firmware runtime: **v0.4.75-dev**, the existing PO-accepted build. No new firmware compilation or flash was performed for this release.

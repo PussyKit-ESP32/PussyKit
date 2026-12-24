@@ -1,5 +1,5 @@
 """Package the approved website and unchanged, hash-verified release images."""
-from community_stats import collect
+from community_stats import collect, targets
 from pathlib import Path
 import hashlib,json,shutil,urllib.request
 root=Path(__file__).resolve().parents[1]; out=root/'_site';out.mkdir(exist_ok=False)
@@ -8,6 +8,7 @@ for name in ['assets','data','docs','licenses']:
 for p in root.glob('*.html'):shutil.copy2(p,out/p.name)
 (out/'.nojekyll').touch()
 try:
+ (out/'data/stats-targets.json').write_text(json.dumps(targets(),indent=2)+'\n')
  (out/'data/community-stats.json').write_text(json.dumps(collect(),indent=2)+'\n')
 except Exception as e:
  print('Live GitHub statistics unavailable; retaining measured published snapshot.')

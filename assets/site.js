@@ -74,6 +74,7 @@ function community(){main.innerHTML=`<section class="page-head">${eyebrow('Commu
 
 let apps=[],media={},releases={},installerConfig={},docIndex={};
 chrome();
+import('./community-events.mjs?v=stats1').then(m=>m.mountEvents()).catch(()=>{});
 (async()=>{try{const paths=['data/apps.json','data/media.json','data/releases.json','data/installer.json','docs/index.json'];const data=await Promise.all(paths.map(async p=>{const r=await fetch(p,{cache:"no-cache"});if(!r.ok)throw Error(`Missing local source: ${p}`);return r.json();}));[apps,media,releases,installerConfig,docIndex]=[data[0].apps,...data.slice(1)];
  if(!localPreview){main.innerHTML='<section class="page-head"><h1>Publication is on hold.</h1><p>This candidate is for local review only. No internal images, downloads or device controls have been enabled for this host.</p></section>';return;}
  if(page==='index')home();else if(page==='apps')catalog();else if(page==='app')await detail();else if(page==='install')installer();else if(page==='releases')releasesPage();else if(page==='docs')await docsPage();else if(page==='community')community();else if(page==='about')await aboutPage();else if(page==='roadmap'){const response=await fetch('docs/roadmap-2027.md');if(!response.ok)throw Error('Roadmap unavailable');main.innerHTML='<section class="page-head"><h1>Public Roadmap 2027</h1><p>Our direction, shaped by the community.</p></section><section class="page-bottom panel">'+markdown(await response.text())+'</section>';}
